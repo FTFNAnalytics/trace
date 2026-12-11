@@ -42,6 +42,20 @@ Primary sources first. Campaign-finance figures in the dossier come from FEC fil
 - TFTC, "TRACE Act Demands KYC" (crypto-industry outlet; source of the Anthropic-donation framing): https://www.tftc.io/senate-ai-committee-nuclear-model-trace-act-kyc-open-source
 - ComputeLeap, "Open Weight, With a Government ID" (developer criticism; Coin Center "constitutionally suspect"): https://www.computeleap.com/blog/trace-act-open-weight-models/
 
+## AI-industry money section (ai-money/)
+
+Computed 11 Dec 2026 from FEC bulk downloads (2026 cycle), https://www.fec.gov/data/browse-data/?tab=bulk-data :
+
+- `pas226` (committee-to-candidate contributions) for company PACs: Anthropic PBC PAC C00946111, Microsoft MSVPAC C00227546, Google LLC NetPAC C00428623, Meta Platforms PAC C00502906, Amazon PAC C00360354, Nvidia NVPAC C00960070, Palantir PAC C00498691. No OpenAI, xAI, or Apple PAC exists in the committee master (`cm26`).
+- `indiv26` (itemized individual contributions, 39,446,135 rows) for employees' personal donations, matched on donor-written employer with audited false-positive removal; candidates/committees from `cn26`/`ccl26`.
+- Super PAC independent expenditures: WhoVotedWhy, "Follow the money" (FEC Schedule E compilation, as of 17 Nov 2026): https://whovotedwhy.com/follow-the-money
+- Cross-checks: contributions.fyi organization/PAC pages (Anthropic, AnthroPAC C00946111, Microsoft, Google, Meta, Amazon); Publius Papers Anthropic employer page (above); Kadoa, AI donations at the 3 Dec 2026 Huang hearing: https://www.kadoa.com/congress/insights/ai-donations-huang-hearing
+- Anthropic's $40M to Public First Action (announced 12 Feb and 21 Jul 2026, restricted to policy/education): https://horizonreports.org/article/anthropic-adds-20m-to-ai-safety-pac-total-hits-40m
+- OpenAI's 1 Jun 2026 statement (no PAC, no super PAC donations, no candidate contributions): https://www.keepingupwith.ai/articles/openai-clarifies-political-neutrality-stance-amid-rising-ai-lobbying/
+- Nvidia NVPAC committee page (receipts $288,221 through 23 Nov 2026, no candidate contributions): https://www.fec.gov/data/committee/C00960070/
+- Elon Musk 2026-cycle personal giving (~$486M, Bloomberg FEC analysis): http://particle.news/story/elon-musk-donated-486-million-to-2026-midterms-mostly-to-his-super-pac
+- Caution on viral "Anthropic money touches 452 lawmakers" claims (network-map definitions vs. FEC-direct giving): https://explainx.ai/blog/anthropic-pac-178-house-members-network-map-claimed-vs-verified-2026
+
 ## Method notes
 
 - Donation totals differ across trackers by counting method: direct PAC contributions are capped at $5,000 per election ($10,000 per cycle), while conduit-bundled individual gifts (e.g. through AIPAC's PAC) are reported separately and sometimes summed into "top PAC" figures. The dossier states which basis each figure uses.

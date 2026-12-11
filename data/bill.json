@@ -8,18 +8,64 @@
   "originChamber": "house",
   "summary": "Requires U.S. platforms that distribute AI models (for example Hugging Face or GitHub) to collect registration information from anyone who uploads or downloads a \"covered model\": a foundation model, AI agent or tool developed by, or derived from one developed by, a foreign entity of concern (China, Russia, Iran, North Korea), subject to a Commerce Department size threshold, a Commerce designation, or the uploader declaring it is built for offensive cyber operations or chemical, biological, radiological or nuclear weapons work.",
   "introducedBy": [
-    { "role": "sponsor", "bioguide": "G000583", "name": "Josh Gottheimer", "chamber": "house", "state": "NJ", "district": 5, "party": "D" },
-    { "role": "introduced-with", "bioguide": "M001194", "name": "John Moolenaar", "chamber": "house", "state": "MI", "district": 2, "party": "R" }
+    {
+      "role": "sponsor",
+      "bioguide": "G000583",
+      "name": "Josh Gottheimer",
+      "chamber": "house",
+      "state": "NJ",
+      "district": 5,
+      "party": "D"
+    },
+    {
+      "role": "introduced-with",
+      "bioguide": "M001194",
+      "name": "John Moolenaar",
+      "chamber": "house",
+      "state": "MI",
+      "district": 2,
+      "party": "R"
+    }
   ],
-  "referredTo": ["House Committee on Energy and Commerce"],
+  "referredTo": [
+    "House Committee on Energy and Commerce"
+  ],
   "relevantCommittees": [
-    { "chamber": "house", "nameIncludes": "Energy and Commerce", "reason": "The bill was referred here." },
-    { "chamber": "house", "nameIncludes": "Intelligence", "reason": "Oversees NSA and cyber matters the sponsors cite (our reading, not a referral)." },
-    { "chamber": "house", "nameIncludes": "Strategic Competition", "reason": "The China select committee chaired by co-lead Moolenaar (our reading, not a referral)." },
-    { "chamber": "house", "nameIncludes": "Homeland Security", "reason": "Cybersecurity jurisdiction (our reading, not a referral)." },
-    { "chamber": "senate", "nameIncludes": "Commerce, Science", "reason": "Likely Senate counterpart to Energy and Commerce for this subject (our reading)." },
-    { "chamber": "senate", "nameIncludes": "Intelligence", "reason": "Cyber and foreign-threat oversight (our reading)." },
-    { "chamber": "senate", "nameIncludes": "Homeland Security", "reason": "Cybersecurity jurisdiction (our reading)." }
+    {
+      "chamber": "house",
+      "nameIncludes": "Energy and Commerce",
+      "reason": "The bill was referred here."
+    },
+    {
+      "chamber": "house",
+      "nameIncludes": "Intelligence",
+      "reason": "Oversees NSA and cyber matters the sponsors cite (our reading, not a referral)."
+    },
+    {
+      "chamber": "house",
+      "nameIncludes": "Strategic Competition",
+      "reason": "The China select committee chaired by co-lead Moolenaar (our reading, not a referral)."
+    },
+    {
+      "chamber": "house",
+      "nameIncludes": "Homeland Security",
+      "reason": "Cybersecurity jurisdiction (our reading, not a referral)."
+    },
+    {
+      "chamber": "senate",
+      "nameIncludes": "Commerce, Science",
+      "reason": "Likely Senate counterpart to Energy and Commerce for this subject (our reading)."
+    },
+    {
+      "chamber": "senate",
+      "nameIncludes": "Intelligence",
+      "reason": "Cyber and foreign-threat oversight (our reading)."
+    },
+    {
+      "chamber": "senate",
+      "nameIncludes": "Homeland Security",
+      "reason": "Cybersecurity jurisdiction (our reading)."
+    }
   ],
   "provisions": [
     {
@@ -65,7 +111,8 @@
     "Introduced 9 December 2026 and referred to the House Committee on Energy and Commerce.",
     "As of 10 December 2026, Congress.gov listed the bill without published text. The sponsors' posted text, dated 7 December 2026, is the checkable version.",
     "The 119th Congress ends 3 January 2027. If the bill is not passed by then it must be reintroduced in the 120th Congress under a new number; add that bill under alsoTrack as a successor and the tracker will follow it.",
-    "No Senate companion was known as of 11 December 2026."
+    "No Senate companion was known as of 11 December 2026.",
+    "As of 11 December 2026, no member of Congress besides the two sponsors had commented on the bill in the coverage we read."
   ],
   "topics": [
     "AI model distribution",
@@ -78,14 +125,18 @@
   "alsoTrack": [],
   "relatedBills": [
     {
-      "congress": 119, "type": "hr", "number": "9546",
+      "congress": 119,
+      "type": "hr",
+      "number": "9546",
       "title": "Cloud Security Act",
       "relationship": "Same two sponsors (June 2026): lets cloud providers voluntarily report suspected adversary misuse of rented advanced AI chips to Commerce",
       "alignment": "same",
       "note": "Treated as pointing the same way as TRACE: both make AI infrastructure providers responsible for spotting adversary use. Change to \"unclear\" if you disagree."
     },
     {
-      "congress": 119, "type": "hr", "number": "10981",
+      "congress": 119,
+      "type": "hr",
+      "number": "10981",
       "title": "American AI Security Act",
       "relationship": "Gottheimer with Rep. Lawler: mandatory NSA pre-deployment review of the most powerful U.S. models",
       "alignment": "unclear",
@@ -93,8 +144,14 @@
     }
   ],
   "unnumberedRelatedBills": [
-    { "title": "China FIREWALL Act", "relationship": "Gottheimer: ban Chinese open-weight models from federal devices and systems" },
-    { "title": "No DeepSeek on Government Devices Act", "relationship": "Gottheimer: enacted through the FY26 NDAA" }
+    {
+      "title": "China FIREWALL Act",
+      "relationship": "Gottheimer: ban Chinese open-weight models from federal devices and systems"
+    },
+    {
+      "title": "No DeepSeek on Government Devices Act",
+      "relationship": "Gottheimer: enacted through the FY26 NDAA"
+    }
   ],
   "sources": [
     {
@@ -106,11 +163,68 @@
       "label": "Trace research dossier, 11 Dec 2026",
       "url": "https://github.com/FTFNAnalytics/trace/blob/main/gottheimer-moolenaar-trace-act-dossier-2026-12-11.md",
       "note": "Source of the bill number, the provision breakdown and the related bills."
+    },
+    {
+      "label": "Bankless report via Yahoo News, 10 Dec 2026",
+      "url": "https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html",
+      "note": "Gives the number H.R. 11301 and says no text was published yet. Names no other members."
     }
   ],
   "breakdownSource": {
     "repo": "FTFNAnalytics/trace",
     "path": "gottheimer-moolenaar-trace-act-dossier-2026-12-11.md",
     "commit": "ef4b20b"
-  }
+  },
+  "outsideReactions": [
+    {
+      "who": "Coin Center",
+      "role": "Crypto policy nonprofit; Peter Van Valkenburgh, executive director",
+      "stance": "critical",
+      "quote": "constitutionally suspect",
+      "summary": "Called the bill's approach constitutionally suspect.",
+      "date": "2026-12-10",
+      "url": "https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html",
+      "sourceName": "Bankless via Yahoo News"
+    },
+    {
+      "who": "Hugging Face",
+      "role": "Model hosting platform the bill would cover; Clem Delangue, CEO",
+      "stance": "engaged",
+      "quote": null,
+      "summary": "Asked Gottheimer for a meeting. No position stated.",
+      "date": "2026-12-10",
+      "url": "https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html",
+      "sourceName": "Bankless via Yahoo News"
+    },
+    {
+      "who": "AntSeed",
+      "role": "Peer-to-peer AI inference network",
+      "stance": "critical",
+      "quote": "anyone can serve an open model and anyone can use it",
+      "summary": "Responded by promoting decentralized serving of open models.",
+      "date": "2026-12-10",
+      "url": "https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html",
+      "sourceName": "Bankless via Yahoo News"
+    },
+    {
+      "who": "CASRAI",
+      "role": "Research policy group",
+      "stance": "analytical",
+      "quote": "anonymous access leaves investigators without a useful trail when tools appear in attacks",
+      "summary": "Also argued that registration, identity checks and model access are separate questions for research work.",
+      "date": "2026-12-10",
+      "url": "https://newscord.org/article/gottheimer-and-moolenaar-introduce-trace-act-to-require-identity-checks-for-ai-d--Story_20261210_USbilltargetsanonymoe767c4a6",
+      "sourceName": "Newscord roundup"
+    },
+    {
+      "who": "China's Foreign Ministry",
+      "role": "Spokesperson Mao Ning",
+      "stance": "critical",
+      "quote": "overstretching the concept of national security",
+      "summary": "Urged AI governance cooperation instead of what it called overstretching national security.",
+      "date": "2026-12-10",
+      "url": "https://newscord.org/article/gottheimer-and-moolenaar-introduce-trace-act-to-require-identity-checks-for-ai-d--Story_20261210_USbilltargetsanonymoe767c4a6",
+      "sourceName": "Newscord roundup, citing Global Times"
+    }
+  ]
 }

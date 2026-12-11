@@ -32,7 +32,7 @@ A Next.js site that tracks the bill and where every House member and senator sta
 | `data/statements.json` | Members' public statements. Each needs an https source link; an inferred one needs its reasoning | By hand, then `npm run check:data` |
 | `data/members.json` | All sitting members and committee seats (public-domain congress-legislators data) | `npm run ingest:members` |
 | `data/ai-bills.json` | Past AI bills, who did what on each, and members' statements on AI model access, compiled 11 Dec 2026. Whether each bill points the same way as TRACE is our reading, with the reason given | By hand, then `npm run check:data` |
-| `data/money.json` | AI-industry groups (funders, totals, recipients) and per-member funding, compiled 11 Dec 2026 from FEC pages and trackers built on FEC filings | By hand, then `npm run check:data` |
+| `data/money.json` | AI-industry groups (funders, totals, recipients) and per-member funding, compiled 11 Dec 2026 from FEC pages and trackers built on FEC filings | By hand, then `npm run check:data`. `npm run ingest:money` (needs `FEC_API_KEY`, free at https://api.data.gov/signup/) adds each member's top employers, top PACs and outside spending from the FEC and keeps hand-entered rows |
 | `data/bill-status.json` | Bill actions, sponsors, cosponsors, committees, and roll calls for the bill and related bills | `npm run ingest:bill` (needs `CONGRESS_API_KEY`, free at https://api.congress.gov/sign-up/) |
 
 ### Positions

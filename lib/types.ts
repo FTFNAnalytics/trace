@@ -121,6 +121,8 @@ export interface BillBreakdown extends BillRef {
   relatedBills: RelatedBill[];
   unnumberedRelatedBills: UnnumberedRelatedBill[];
   sources: SourceLink[];
+  /** Reactions from groups, companies and governments outside Congress. Never used for member positions. */
+  outsideReactions?: OutsideReaction[];
   breakdownSource: { repo: string; path: string; commit: string };
 }
 
@@ -383,4 +385,15 @@ export interface MoneyFile {
   groups: MoneyGroup[];
   members: MemberMoney[];
   notFound: string[];
+}
+
+export interface OutsideReaction {
+  who: string;
+  role: string;
+  stance: "supportive" | "critical" | "engaged" | "analytical";
+  quote: string | null;
+  summary: string;
+  date: string;
+  url: string;
+  sourceName: string;
 }

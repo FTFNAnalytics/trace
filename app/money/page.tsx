@@ -156,7 +156,7 @@ export default function MoneyPage() {
         <ul className="notes small">{money.notFound.map((n) => <li key={n}>{n.replace(/^[a-z-]+: /, "")}</li>)}</ul>
         <p className="small muted">
           The OpenFEC API and OpenSecrets could not be reached while this was compiled, so most members have no top
-          industries, contributors or PACs yet. Data from the FEC API or OpenSecrets would fill them.
+          industries, contributors or PACs yet. Running <code>npm run ingest:money</code> with a free FEC key, anywhere the FEC API can be reached, fills them from the FEC Data from the FEC API or OpenSecrets would fill them.rsquo;s own data.
         </p>
       </section>
     </>

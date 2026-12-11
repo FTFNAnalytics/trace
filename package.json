@@ -14,7 +14,8 @@
     "check:data": "node scripts/check-data.ts",
     "test": "node --test \"lib/**/*.test.ts\"",
     "typecheck": "tsc --noEmit",
-    "docs:process": "node scripts/write-process-doc.ts"
+    "docs:process": "node scripts/write-process-doc.ts",
+    "ingest:money": "node scripts/ingest-money.ts"
   },
   "engines": {
     "node": ">=22.18"

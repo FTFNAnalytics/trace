@@ -129,6 +129,24 @@ export default function BillPage() {
         </ul>
       </section>
 
+      {bill.outsideReactions && bill.outsideReactions.length > 0 && (
+        <section>
+          <h2>Reactions from outside Congress</h2>
+          <p className="muted small">Groups, companies and governments. Shown for context and never used to set a member&rsquo;s position.</p>
+          <ul className="evidence">
+            {bill.outsideReactions.map((r) => (
+              <li key={r.who}>
+                <div className="ev-head"><strong>{r.who}</strong> <span className="tag">{r.stance}</span> <span className="ev-date">{formatDate(r.date)}</span></div>
+                <p className="small muted">{r.role}</p>
+                {r.quote && <blockquote>&ldquo;{r.quote}&rdquo;</blockquote>}
+                <p className="small">{r.summary}</p>
+                <p className="source">Source: <a href={r.url}>{r.sourceName}</a></p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section>
         <h2>Sources</h2>
         <ul>

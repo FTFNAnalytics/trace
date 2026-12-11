@@ -239,3 +239,148 @@ export interface Position {
   evidence: Evidence[];
   relevantCommittees: Array<CommitteeRole & { reason: string }>;
 }
+
+// ---- Past AI bills (data/ai-bills.json) ----
+
+/** What a member did on a past AI bill. */
+export type AiRole = "sponsor" | "cosponsor" | "supporter" | "opponent" | "voted-yea" | "voted-nay";
+
+/** How a past bill relates to TRACE-style restrictions. same: backing it points the same way as backing TRACE. */
+export type AiAlignment = "same" | "opposite" | "unclear";
+
+export interface AiBillMember {
+  member: MemberRef;
+  role: AiRole;
+  basis: Basis;
+  date: string | null;
+  quote: string | null;
+  summary: string;
+  url: string;
+  sourceName: string;
+  reasoning: string | null;
+}
+
+export interface AiBill {
+  id: string;
+  congress: number | null;
+  type: BillType | null;
+  number: string | null;
+  title: string;
+  introducedDate: string | null;
+  summary: string;
+  status: string;
+  alignment: AiAlignment;
+  alignmentReason: string;
+  sources: SourceLink[];
+  members: AiBillMember[];
+}
+
+/** favours-restriction: favours limits on access to AI models or chips like TRACE's. defends-open: defends open access or opposes such limits. */
+export type AiLeaning = "favours-restriction" | "defends-open" | "mixed";
+
+export interface AiStatement {
+  id: string;
+  member: MemberRef;
+  stance: AiLeaning;
+  scope: "bill" | "subject";
+  type: string;
+  date: string | null;
+  quote: string | null;
+  summary: string;
+  url: string;
+  sourceName: string;
+  basis: Basis;
+  reasoning: string | null;
+}
+
+export interface AiBillsFile {
+  compiledOn: string;
+  note: string;
+  bills: AiBill[];
+  statements: AiStatement[];
+  notFound: string[];
+}
+
+// ---- Money (data/money.json) ----
+
+export type MoneyType =
+  | "direct"
+  | "direct-pac"
+  | "employee-aggregate"
+  | "industry-aggregate"
+  | "bundled"
+  | "outside-for"
+  | "outside-against";
+
+export interface MoneyFigure {
+  label: string;
+  amount: number | null;
+  cycle?: string;
+  asOf?: string;
+  note?: string | null;
+  url: string;
+  source: string;
+}
+
+export interface MoneyFunder {
+  name: string;
+  amount: number | null;
+  note?: string | null;
+  url: string;
+  source: string;
+}
+
+export interface MoneyRecipient {
+  member: string;
+  chamber: Chamber | null;
+  state: string | null;
+  district?: number | null;
+  party?: string | null;
+  type: MoneyType;
+  amount: number | null;
+  cycle?: string;
+  asOf?: string;
+  note?: string | null;
+  url: string;
+  source: string;
+}
+
+export interface MoneyGroup {
+  name: string;
+  kind: "super-pac" | "dark-money" | "company-pac" | "other";
+  side: string;
+  funders: MoneyFunder[];
+  totals: MoneyFigure[];
+  recipients: MoneyRecipient[];
+}
+
+export interface MoneyRow {
+  name: string;
+  amount: number | null;
+  type: MoneyType;
+  cycle?: string;
+  note?: string | null;
+  url: string;
+  source: string;
+}
+
+export interface MemberMoney {
+  member: MemberRef;
+  committee: string | null;
+  cycle: string | null;
+  totals: MoneyFigure[];
+  topIndustries: MoneyRow[];
+  topContributors: MoneyRow[];
+  topPacs: MoneyRow[];
+  aiMoney: MoneyRow[];
+  outside: MoneyRow[];
+  gaps: string;
+}
+
+export interface MoneyFile {
+  compiledOn: string;
+  caveats: string[];
+  groups: MoneyGroup[];
+  members: MemberMoney[];
+  notFound: string[];
+}

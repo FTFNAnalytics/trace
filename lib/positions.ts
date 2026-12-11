@@ -1,6 +1,8 @@
 import { billKey, billLabel, congressGovBillUrl } from "./bills.ts";
+import { aiEvidenceFor } from "./ai-record.ts";
 import { resolveMember } from "./members.ts";
 import type {
+  AiBillsFile,
   BillBreakdown,
   BillRef,
   Evidence,
@@ -32,6 +34,8 @@ export interface PositionInputs {
   roster: Member[];
   status: StatusFile;
   statements: Statement[];
+  /** Past AI bills and statements. Used only as inferred, subject-scope evidence. */
+  aiBills?: AiBillsFile;
 }
 
 export function trackedRefs(bill: BillBreakdown): BillRef[] {
@@ -162,9 +166,16 @@ export function computePositions(inp: PositionInputs): Map<string, Position> {
     });
   }
 
+  // --- Past AI bills and statements (inferred, subject-scope) ---
+  const skipIds = new Set(
+    inp.bill.relatedBills.filter((r) => inp.status.bills[billKey(r)]).map((r) => billKey(r)),
+  );
+  const skipUrls = new Set(inp.statements.map((s) => s.url));
+
   // --- Resolve ---
   const out = new Map<string, Position>();
   for (const m of inp.roster) {
+    if (inp.aiBills) for (const e of aiEvidenceFor(m, inp.aiBills, skipIds, skipUrls)) add(m.bioguide, e);
     const ev = (evidence.get(m.bioguide) ?? []).sort(byDateDesc);
     out.set(m.bioguide, { ...decide(ev), bioguide: m.bioguide, evidence: ev, relevantCommittees: relevantSeats(m, inp.bill) });
   }

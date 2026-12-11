@@ -1,0 +1,3746 @@
+{
+  "compiledOn": "2026-12-11",
+  "note": "Compiled from pages read on 11 Dec 2026. Each member row links the page it was read on. Party is never used to place anyone.",
+  "bills": [
+    {
+      "id": "118-hr-8315",
+      "congress": 118,
+      "type": "hr",
+      "number": "8315",
+      "title": "ENFORCE Act (Enhancing National Frameworks for Overseas Restriction of Critical Exports Act)",
+      "introducedDate": "2024-05-08",
+      "summary": "Would amend the Export Control Reform Act of 2018 so the President/Commerce could control exports of, and U.S. persons' activities related to, 'covered artificial intelligence systems' that pose serious national security risks. The chairman said it targeted closed AI systems and would not affect open-source models.",
+      "status": "Ordered reported (amended) by House Foreign Affairs Committee 43-3 on 2024-05-22; no floor action; died at end of 118th Congress (as of 2026-12-11).",
+      "alignment": "same",
+      "alignmentReason": "Backing export-control authority over AI systems and model software points toward support for controls on adversary AI models such as TRACE.",
+      "sources": [
+        {
+          "label": "HFAC press release: ENFORCE Act passes committee 43-3",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mccaul-s-enforce-act-passes-out-committee-with-broad-bipartisan-support-43-3"
+        },
+        {
+          "label": "HFAC press release: bipartisan coalition introduces ENFORCE Act",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/bipartisan-coalition-introduces-monumental-bill-giving-admin-authority-export-control-advanced-ai-systems"
+        },
+        {
+          "label": "LegiScan sponsors list, H.R. 8315",
+          "url": "https://legiscan.com/US/sponsors/HB8315/2023"
+        },
+        {
+          "label": "ETO AGORA entry",
+          "url": "https://agora.eto.tech/instrument/852"
+        },
+        {
+          "label": "MeriTalk on markup",
+          "url": "https://www.meritalk.com/?p=189882"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Michael McCaul",
+            "chamber": "house",
+            "state": "TX",
+            "district": 10,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2024-05-08",
+          "quote": "without stifling U.S. innovation or affecting open-source models.",
+          "summary": "Sponsor and then-HFAC chairman; called the gap in AI export controls a dangerous loophole and said the bill lets BIS control closed AI systems without affecting open-source models.",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mccaul-s-enforce-act-passes-out-committee-with-broad-bipartisan-support-43-3",
+          "sourceName": "House Foreign Affairs Committee",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "John Moolenaar",
+            "chamber": "house",
+            "state": "MI",
+            "district": 2,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2024-05-10",
+          "quote": "Artificial intelligence is a foundational technology of the future",
+          "summary": "Co-lead of the bill as chairman of the Select Committee on the CCP. Now co-lead of TRACE.",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/bipartisan-coalition-introduces-monumental-bill-giving-admin-authority-export-control-advanced-ai-systems",
+          "sourceName": "House Foreign Affairs Committee",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Raja Krishnamoorthi",
+            "chamber": "house",
+            "state": "IL",
+            "district": 8,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2024-05-10",
+          "quote": "Under current law, our national security community does not have the authority necessary to prevent",
+          "summary": "Co-lead as Select Committee on the CCP ranking member; argued existing law lacks authority to stop adversary access to U.S. AI.",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/bipartisan-coalition-introduces-monumental-bill-giving-admin-authority-export-control-advanced-ai-systems",
+          "sourceName": "House Foreign Affairs Committee",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Susan Wild",
+            "chamber": "house",
+            "state": "PA",
+            "district": 7,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2024-05-10",
+          "quote": "This bill will help protect both our national and economic security",
+          "summary": "Co-lead of the bill (no longer in Congress).",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/bipartisan-coalition-introduces-monumental-bill-giving-admin-authority-export-control-advanced-ai-systems",
+          "sourceName": "House Foreign Affairs Committee",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Brad Sherman",
+            "chamber": "house",
+            "state": "CA",
+            "district": 32,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Listed as cosponsor.",
+          "url": "https://legiscan.com/US/sponsors/HB8315/2023",
+          "sourceName": "LegiScan",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Gregory Meeks",
+            "chamber": "house",
+            "state": "NY",
+            "district": 5,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Listed as cosponsor (HFAC ranking member).",
+          "url": "https://legiscan.com/US/sponsors/HB8315/2023",
+          "sourceName": "LegiScan",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Ann Wagner",
+            "chamber": "house",
+            "state": "MO",
+            "district": 2,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Listed as cosponsor.",
+          "url": "https://legiscan.com/US/sponsors/HB8315/2023",
+          "sourceName": "LegiScan",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Joe Wilson",
+            "chamber": "house",
+            "state": "SC",
+            "district": 2,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Listed as cosponsor.",
+          "url": "https://legiscan.com/US/sponsors/HB8315/2023",
+          "sourceName": "LegiScan",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Brian Mast",
+            "chamber": "house",
+            "state": "FL",
+            "district": 21,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Listed as cosponsor; now HFAC chairman.",
+          "url": "https://legiscan.com/US/sponsors/HB8315/2023",
+          "sourceName": "LegiScan",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Michael Lawler",
+            "chamber": "house",
+            "state": "NY",
+            "district": 17,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Listed as cosponsor.",
+          "url": "https://legiscan.com/US/sponsors/HB8315/2023",
+          "sourceName": "LegiScan",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Thomas Kean Jr.",
+            "chamber": "house",
+            "state": "NJ",
+            "district": 7,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Listed as cosponsor.",
+          "url": "https://legiscan.com/US/sponsors/HB8315/2023",
+          "sourceName": "LegiScan",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Young Kim",
+            "chamber": "house",
+            "state": "CA",
+            "district": 40,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Listed as cosponsor.",
+          "url": "https://legiscan.com/US/sponsors/HB8315/2023",
+          "sourceName": "LegiScan",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-s-1638",
+      "congress": 119,
+      "type": "s",
+      "number": "1638",
+      "title": "Protection Against Foreign Adversarial Artificial Intelligence Act of 2025",
+      "introducedDate": null,
+      "summary": "Bars federal contractors from using DeepSeek or successor High-Flyer apps on contract work, with Commerce waivers, and orders a report on espionage risks of AI from China, North Korea, Iran and Russia.",
+      "status": "Announced 2025-05-07; Steptoe tracker (Dec 2026) lists as Introduced.",
+      "alignment": "same",
+      "alignmentReason": "Extends adversary-AI restrictions beyond government to private contractors, a step toward TRACE's private-sector reach.",
+      "sources": [
+        {
+          "label": "Sen. Cassidy release",
+          "url": "https://www.cassidy.senate.gov/newsroom/press-releases/cassidy-rosen-introduce-legislation-to-protect-sensitive-federal-data-from-deepseek-adversarial-ai-technologies"
+        },
+        {
+          "label": "Steptoe tracker Dec 2026",
+          "url": "https://www.steptoe.com/a/web/2PMZcac7Ai5vvuQ1bWYb26/steptoe-federal-ai-legislative-tracker_december-2026.pdf"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Bill Cassidy",
+            "chamber": "senate",
+            "state": "LA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-05-07",
+          "quote": "By feeding sensitive data into systems like DeepSeek, we give China another weapon,",
+          "summary": "Introduced the bill (Steptoe names him sponsor).",
+          "url": "https://www.cassidy.senate.gov/newsroom/press-releases/cassidy-rosen-introduce-legislation-to-protect-sensitive-federal-data-from-deepseek-adversarial-ai-technologies",
+          "sourceName": "Sen. Cassidy press release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Jacky Rosen",
+            "chamber": "senate",
+            "state": "NV",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-05-07",
+          "quote": "I will continue working across party lines to bolster our national security and protect Americans' data.",
+          "summary": "Co-introduced with Cassidy.",
+          "url": "https://www.cassidy.senate.gov/newsroom/press-releases/cassidy-rosen-introduce-legislation-to-protect-sensitive-federal-data-from-deepseek-adversarial-ai-technologies",
+          "sourceName": "Sen. Cassidy press release",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-6875",
+      "congress": 119,
+      "type": "hr",
+      "number": "6875",
+      "title": "AI OVERWATCH Act (House)",
+      "introducedDate": null,
+      "summary": "Requires licences for exports of high-performance AI chips to countries of concern and gives Congress oversight (including the ability to block) such exports; as amended includes a two-year ban on Nvidia Blackwell sales to China.",
+      "status": "Introduced Dec 2025 by Rep. Mast; HFAC advanced it 42-2-1 (present) on 2026-01-21; 15 cosponsors per committee. Floor status not confirmed (as of 2026-12-11).",
+      "alignment": "same",
+      "alignmentReason": "Restricts adversary access to advanced AI technology and was opposed by deregulatory voices (e.g., White House AI czar), mirroring the likely TRACE coalition split.",
+      "sources": [
+        {
+          "label": "HFAC: Chairman Mast, HFAC advances AI OVERWATCH Act",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-hfac-advances-ai-overwatch-act"
+        },
+        {
+          "label": "Axios: bill to curb chip sales to China advances",
+          "url": "https://www.axios.com/2026/01/21/bill-chip-sales-china-advances"
+        },
+        {
+          "label": "Select Committee on China release",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-committee-passes-legislation-protecting-american-technology"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Brian Mast",
+            "chamber": "house",
+            "state": "FL",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-01-21",
+          "quote": "This bill is very simple. It keeps America's advanced AI chips out of the hands of Chinese commie spies.",
+          "summary": "Sponsor; HFAC chairman.",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-hfac-advances-ai-overwatch-act",
+          "sourceName": "House Foreign Affairs Committee",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "John Moolenaar",
+            "chamber": "house",
+            "state": "MI",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-01-21",
+          "quote": "Advanced AI chips are foundational to economic growth and military power,",
+          "summary": "Original cosponsor.",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-committee-passes-legislation-protecting-american-technology",
+          "sourceName": "House Select Committee on China",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Bill Huizenga",
+            "chamber": "house",
+            "state": "MI",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Original cosponsor.",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-hfac-advances-ai-overwatch-act",
+          "sourceName": "House Foreign Affairs Committee",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Keith Self",
+            "chamber": "house",
+            "state": "TX",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Original cosponsor (Europe Subcommittee chair).",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-hfac-advances-ai-overwatch-act",
+          "sourceName": "House Foreign Affairs Committee",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Young Kim",
+            "chamber": "house",
+            "state": "CA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Original cosponsor.",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-hfac-advances-ai-overwatch-act",
+          "sourceName": "House Foreign Affairs Committee",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Rick Crawford",
+            "chamber": "house",
+            "state": "AR",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Original cosponsor.",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-hfac-advances-ai-overwatch-act",
+          "sourceName": "House Foreign Affairs Committee",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Darin LaHood",
+            "chamber": "house",
+            "state": "IL",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Original cosponsor.",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-hfac-advances-ai-overwatch-act",
+          "sourceName": "House Foreign Affairs Committee",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Warren Davidson",
+            "chamber": "house",
+            "state": "OH",
+            "district": null,
+            "party": "R"
+          },
+          "role": "supporter",
+          "basis": "stated",
+          "date": "2026-01-21",
+          "quote": null,
+          "summary": "At markup, disputed online influencers' claims that the bill was 'pro China' or 'anti Trump'.",
+          "url": "https://www.axios.com/2026/01/21/bill-chip-sales-china-advances",
+          "sourceName": "Axios",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Rich McCormick",
+            "chamber": "house",
+            "state": "GA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-21",
+          "quote": null,
+          "summary": "One of two committee no votes. (He was an original cosponsor of the Remote Access Security Act, so his objection appears specific to this bill.)",
+          "url": "https://www.axios.com/2026/01/21/bill-chip-sales-china-advances",
+          "sourceName": "Axios",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Andy Barr",
+            "chamber": "house",
+            "state": "KY",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-21",
+          "quote": null,
+          "summary": "One of two committee no votes.",
+          "url": "https://www.axios.com/2026/01/21/bill-chip-sales-china-advances",
+          "sourceName": "Axios",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Darrell Issa",
+            "chamber": "house",
+            "state": "CA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "opponent",
+          "basis": "inferred",
+          "date": "2026-01-21",
+          "quote": null,
+          "summary": "Voted 'present' at the committee markup.",
+          "url": "https://www.axios.com/2026/01/21/bill-chip-sales-china-advances",
+          "sourceName": "Axios",
+          "reasoning": "A present vote withholds support but is not a no; treat as weak signal of reservations only."
+        }
+      ]
+    },
+    {
+      "id": "ai-overwatch-act-senate",
+      "congress": 119,
+      "type": "s",
+      "number": null,
+      "title": "AI OVERWATCH Act (Senate)",
+      "introducedDate": null,
+      "summary": "Codifies the administration's ban on exporting the most capable AI chips to adversaries, requires Commerce certifications and individual licences for advanced chip exports, and speeds exports to trusted allies.",
+      "status": "Introduced late April 2026 by Sen. Banks; included in the Senate FY2027 NDAA per sponsor (2026-07-14). Final NDAA outcome not confirmed (as of 2026-12-11).",
+      "alignment": "same",
+      "alignmentReason": "Restricts adversary access to frontier AI hardware.",
+      "sources": [
+        {
+          "label": "Senate Banking minority release on introduction",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-introduce-ai-overwatch-act"
+        },
+        {
+          "label": "Sen. Banks: secures AI OVERWATCH Act in Senate NDAA",
+          "url": "https://www.banks.senate.gov/?p=11620"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Jim Banks",
+            "chamber": "senate",
+            "state": "IN",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-07-14",
+          "quote": "We are in an AI race with the Chinese Communist Party that's powered by the advanced chips",
+          "summary": "Sponsor; secured inclusion in Senate FY2027 NDAA.",
+          "url": "https://www.banks.senate.gov/?p=11620",
+          "sourceName": "Sen. Banks press release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Elizabeth Warren",
+            "chamber": "senate",
+            "state": "MA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-05-04",
+          "quote": "Selling advanced chips to China is bad in the short run and worse in the long run.",
+          "summary": "Cosponsor.",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-introduce-ai-overwatch-act",
+          "sourceName": "Senate Banking Committee (minority)",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Tom Cotton",
+            "chamber": "senate",
+            "state": "AR",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-05-04",
+          "quote": "Our most advanced AI technologies must be kept out of the hands of adversaries like Communist China.",
+          "summary": "Cosponsor.",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-introduce-ai-overwatch-act",
+          "sourceName": "Senate Banking Committee (minority)",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Catherine Cortez Masto",
+            "chamber": "senate",
+            "state": "NV",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-05-04",
+          "quote": "The United States' microchip technology is well ahead of any of its competitors",
+          "summary": "Cosponsor.",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-introduce-ai-overwatch-act",
+          "sourceName": "Senate Banking Committee (minority)",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Pete Ricketts",
+            "chamber": "senate",
+            "state": "NE",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-05-04",
+          "quote": null,
+          "summary": "Cosponsor. (Also co-introduced the SAFE Chips Act with Sen. Coons per a Dec 2025 report.)",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-introduce-ai-overwatch-act",
+          "sourceName": "Senate Banking Committee (minority)",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Jeanne Shaheen",
+            "chamber": "senate",
+            "state": "NH",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-05-04",
+          "quote": "Shipping advanced chips to our primary competitor is a sure way to lose that lead.",
+          "summary": "Cosponsor.",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-introduce-ai-overwatch-act",
+          "sourceName": "Senate Banking Committee (minority)",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "ai-cyber-defense-act",
+      "congress": 119,
+      "type": "hr",
+      "number": null,
+      "title": "AI Cyber Defense Act",
+      "introducedDate": null,
+      "summary": "Directs NIST to define 'distillation attacks' as distinct from legitimate open-weight/open-source collaboration and to develop voluntary standards against such attacks by entities of concern from China, Russia, Iran and North Korea.",
+      "status": "Introduced around 2026-10-22; no action found (as of 2026-12-11).",
+      "alignment": "unclear",
+      "alignmentReason": "Targets the same four countries as TRACE but relies on voluntary standards and explicitly protects legitimate open-weight collaboration.",
+      "sources": [
+        {
+          "label": "CyberScoop",
+          "url": "https://cyberscoop.com/bipartisan-bill-combat-ai-distillation-attacks-nist/"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Pat Harrigan",
+            "chamber": "house",
+            "state": "NC",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-10-22",
+          "quote": "our adversaries just see it as much more beneficial and productive for them",
+          "summary": "Sponsor.",
+          "url": "https://cyberscoop.com/bipartisan-bill-combat-ai-distillation-attacks-nist/",
+          "sourceName": "CyberScoop",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "George Whitesides",
+            "chamber": "house",
+            "state": "CA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-10-22",
+          "quote": "AI is advancing at a breakneck pace",
+          "summary": "Co-lead.",
+          "url": "https://cyberscoop.com/bipartisan-bill-combat-ai-distillation-attacks-nist/",
+          "sourceName": "CyberScoop",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-8094",
+      "congress": 119,
+      "type": "hr",
+      "number": "8094",
+      "title": "AI Foundation Model Transparency Act",
+      "introducedDate": null,
+      "summary": "Directs the FTC, with NIST, to set public disclosure requirements for foundation-model training data and algorithms, while exempting fully open-source models from those rules.",
+      "status": "Introduced; no further action listed (Steptoe tracker, updated 2 Dec 2026).",
+      "alignment": "opposite",
+      "alignmentReason": "Carving fully open-source models out of new obligations signals a view that open models warrant lighter regulation.",
+      "sources": [
+        {
+          "label": "Steptoe Federal AI Legislative Tracker, Dec 2026",
+          "url": "https://www.steptoe.com/a/web/2PMZcac7Ai5vvuQ1bWYb26/steptoe-federal-ai-legislative-tracker_december-2026.pdf"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Donald Beyer",
+            "chamber": "house",
+            "state": "VA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Sponsor; the bill exempts fully open-source models from its FTC disclosure rules.",
+          "url": "https://www.steptoe.com/a/web/2PMZcac7Ai5vvuQ1bWYb26/steptoe-federal-ai-legislative-tracker_december-2026.pdf",
+          "sourceName": "Steptoe tracker",
+          "reasoning": "Open-source exemption in a transparency bill is weak evidence on TRACE, which targets adversary-origin models rather than open models generally."
+        }
+      ]
+    },
+    {
+      "id": "great-american-artificial-intelligence-act-of-2026-discussio",
+      "congress": 119,
+      "type": "hr",
+      "number": null,
+      "title": "Great American Artificial Intelligence Act of 2026 (discussion draft)",
+      "introducedDate": null,
+      "summary": "Discussion draft that would preempt state AI regulation for three years and add frontier-model governance, codify CAISI, reauthorize CISA 2015 and formally establish NAIRR; offers open-source maintainers controlled access to frontier models to find and patch vulnerabilities.",
+      "status": "Discussion draft released ~4 Jun 2026; not introduced under this name as far as found. Separately, the FRONTIER Act (H.R. 9925, Obernolte/Trahan) is listed as introduced; Trahan was reworking it in Nov 2026 to preempt only less-stringent state laws (as of 2026-12-11).",
+      "alignment": "unclear",
+      "alignmentReason": "A vote or position on preempting state AI laws is not a position on TRACE; it signals general appetite for (or resistance to) AI regulation and federal-vs-state control.",
+      "sources": [
+        {
+          "label": "Route Fifty, 5 Jun 2026",
+          "url": "https://www.route-fifty.com/artificial-intelligence/2026/06/lawmakers-propose-ai-framework-would-preempt-state-laws-3-years/413995/"
+        },
+        {
+          "label": "House AI Commission statement",
+          "url": "https://gottheimer.house.gov/posts/statement-house-ai-commission-on-ai-discussion-draft"
+        },
+        {
+          "label": "Steptoe tracker Nov 2026",
+          "url": "https://www.steptoe.com/a/web/u3UBoABYv2v3ehpGebnt9q/steptoe-federal-ai-legislative-tracker_november-2026.pdf"
+        },
+        {
+          "label": "Tech Policy Press Nov 2026 roundup",
+          "url": "https://techpolicy.press/november-2026-us-tech-policy-roundup"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Jay Obernolte",
+            "chamber": "house",
+            "state": "CA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-06-04",
+          "quote": null,
+          "summary": "Co-author of the discussion draft and the FRONTIER Act; per Nov 2026 reporting had not signed on to Trahan's revisions.",
+          "url": "https://www.route-fifty.com/artificial-intelligence/2026/06/lawmakers-propose-ai-framework-would-preempt-state-laws-3-years/413995/",
+          "sourceName": "Route Fifty",
+          "reasoning": "Also chaired the 2024 House AI Task Force, whose report said open models should not be restricted on current evidence."
+        },
+        {
+          "member": {
+            "name": "Lori Trahan",
+            "chamber": "house",
+            "state": "MA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-06-04",
+          "quote": null,
+          "summary": "Co-author of the discussion draft and FRONTIER Act.",
+          "url": "https://www.route-fifty.com/artificial-intelligence/2026/06/lawmakers-propose-ai-framework-would-preempt-state-laws-3-years/413995/",
+          "sourceName": "Route Fifty",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-5388",
+      "congress": 119,
+      "type": "hr",
+      "number": "5388",
+      "title": "American Artificial Intelligence Leadership and Uniformity Act",
+      "introducedDate": null,
+      "summary": "Would impose a temporary moratorium preempting certain state laws that restrict AI models and systems in interstate commerce.",
+      "status": "Introduced; no further action listed (Steptoe tracker, 2 Dec 2026).",
+      "alignment": "unclear",
+      "alignmentReason": "A vote or position on preempting state AI laws is not a position on TRACE; it signals general appetite for (or resistance to) AI regulation and federal-vs-state control.",
+      "sources": [
+        {
+          "label": "Steptoe tracker Nov 2026",
+          "url": "https://www.steptoe.com/a/web/u3UBoABYv2v3ehpGebnt9q/steptoe-federal-ai-legislative-tracker_november-2026.pdf"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Michael Baumgartner",
+            "chamber": "house",
+            "state": "WA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Sponsor of a temporary state-AI-law moratorium.",
+          "url": "https://www.steptoe.com/a/web/u3UBoABYv2v3ehpGebnt9q/steptoe-federal-ai-legislative-tracker_november-2026.pdf",
+          "sourceName": "Steptoe tracker",
+          "reasoning": "Anti-patchwork stance; not evidence on TRACE."
+        }
+      ]
+    },
+    {
+      "id": "trump-america-ai-act-senate-draft-national-framework",
+      "congress": 119,
+      "type": "s",
+      "number": null,
+      "title": "TRUMP AMERICA AI Act (Senate draft national framework)",
+      "introducedDate": null,
+      "summary": "Draft national AI framework, released by Sen. Blackburn in March 2026, that would replace state AI laws and pair preemption with child-safety, creator and conservative-speech provisions, following the White House National AI Legislative Framework.",
+      "status": "Draft released ~18 Mar 2026; no bill number found (as of 2026-12-11).",
+      "alignment": "unclear",
+      "alignmentReason": "A vote or position on preempting state AI laws is not a position on TRACE; it signals general appetite for (or resistance to) AI regulation and federal-vs-state control.",
+      "sources": [
+        {
+          "label": "Bloomberg Law (paywalled excerpt)",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/national-ai-framework-to-override-state-laws-released-by-senate"
+        },
+        {
+          "label": "Tech Policy Press, 20 Mar 2026",
+          "url": "https://techpolicy.press/trump-and-gop-lawmakers-push-for-new-national-ai-legislation"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Marsha Blackburn",
+            "chamber": "senate",
+            "state": "TN",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-03-18",
+          "quote": null,
+          "summary": "Unveiled the draft framework; frames it around children, creators, conservatives and communities.",
+          "url": "https://techpolicy.press/trump-and-gop-lawmakers-push-for-new-national-ai-legislation",
+          "sourceName": "Tech Policy Press",
+          "reasoning": "Shows Blackburn moved from opposing the 2025 moratorium to leading a preemptive framework with protections attached."
+        }
+      ]
+    },
+    {
+      "id": "119-s-321",
+      "congress": 119,
+      "type": "s",
+      "number": "321",
+      "title": "Decoupling America's Artificial Intelligence Capabilities from China Act of 2025",
+      "introducedDate": "2025-01-29",
+      "summary": "Would bar importing AI technology from or exporting it to China, US AI research in or with Chinese firms, and US investment in Chinese AI, with penalties up to 20 years and $1M per violation for individuals; commentators noted the import ban could reach downloads of Chinese model weights though the text does not say so explicitly.",
+      "status": "Introduced 2025-01-29, referred to Senate Judiciary; no cosponsors listed; no further action shown (Steptoe Dec 2026: Introduced).",
+      "alignment": "same",
+      "alignmentReason": "The most sweeping restriction on Chinese AI models, potentially covering downloads, which TRACE addresses in a narrower identity-check form.",
+      "sources": [
+        {
+          "label": "govinfo S.321",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s321is"
+        },
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/2025/02/03/us_senator_download_chinese_ai_model/"
+        },
+        {
+          "label": "Lawfare critique",
+          "url": "https://www.lawfaremedia.org/article/the-hawley-act-threatens-ai-innovation"
+        },
+        {
+          "label": "Bill text (govinfo)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s321is/xhtml/BILLS-119s321is.html"
+        },
+        {
+          "label": "Sen. Hawley press release",
+          "url": "https://www.hawley.senate.gov/?p=5845"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Josh Hawley",
+            "chamber": "senate",
+            "state": "MO",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-01-29",
+          "quote": "America cannot afford to empower our greatest adversary at the expense of our own strength.",
+          "summary": "Sole sponsor; Lawfare cites his aim of cutting China off from American ingenuity.",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s321is",
+          "sourceName": "govinfo S.321",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-1121",
+      "congress": 119,
+      "type": "hr",
+      "number": "1121",
+      "title": "No DeepSeek on Government Devices Act",
+      "introducedDate": "2025-02-07",
+      "summary": "Bars federal employees from using the DeepSeek AI app on government-issued devices.",
+      "status": "Introduced 2025-02-07 (Gottheimer release says 2025-02-06), referred to House Oversight; release from Gottheimer in Sept 2026 coverage says DeepSeek restrictions were later folded into the FY2026 NDAA (not independently verified).",
+      "alignment": "same",
+      "alignmentReason": "Restricts use of a named Chinese AI model on security grounds, the premise TRACE builds on.",
+      "sources": [
+        {
+          "label": "govinfo H.R. 1121",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih"
+        },
+        {
+          "label": "Gottheimer release",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-lahood-introduce-new-bipartisan-legislation-to-protect-americans-from-deepseek"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Josh Gottheimer",
+            "chamber": "house",
+            "state": "NJ",
+            "district": 5,
+            "party": "D"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-02-07",
+          "quote": "This is a five alarm national security fire,",
+          "summary": "Introduced bill barring DeepSeek on federal devices; also said the CCP cannot be allowed to infiltrate officials' devices.",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-lahood-introduce-new-bipartisan-legislation-to-protect-americans-from-deepseek",
+          "sourceName": "Rep. Gottheimer press release; govinfo",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Darin LaHood",
+            "chamber": "house",
+            "state": "IL",
+            "district": 16,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": "Under no circumstances can we allow a CCP company to obtain sensitive government or personal data.",
+          "summary": "Co-lead of the bill with Gottheimer; listed as cosponsor.",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "John Moolenaar",
+            "chamber": "house",
+            "state": "MI",
+            "district": 2,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Raja Krishnamoorthi",
+            "chamber": "house",
+            "state": "IL",
+            "district": 8,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Haley Stevens",
+            "chamber": "house",
+            "state": "MI",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Eugene Simon Vindman",
+            "chamber": "house",
+            "state": "VA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Brian Fitzpatrick",
+            "chamber": "house",
+            "state": "PA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Christopher Deluzio",
+            "chamber": "house",
+            "state": "PA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Claudia Tenney",
+            "chamber": "house",
+            "state": "NY",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Jared Moskowitz",
+            "chamber": "house",
+            "state": "FL",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Seth Moulton",
+            "chamber": "house",
+            "state": "MA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Sheila Cherfilus-McCormick",
+            "chamber": "house",
+            "state": "FL",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Donald Davis",
+            "chamber": "house",
+            "state": "NC",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Nick LaLota",
+            "chamber": "house",
+            "state": "NY",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Greg Landsman",
+            "chamber": "house",
+            "state": "OH",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Debbie Wasserman Schultz",
+            "chamber": "house",
+            "state": "FL",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Blake Moore",
+            "chamber": "house",
+            "state": "UT",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Ritchie Torres",
+            "chamber": "house",
+            "state": "NY",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Cosponsor (govinfo listing).",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr1121ih",
+          "sourceName": "govinfo BILLS-119hr1121ih",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-s-765",
+      "congress": 119,
+      "type": "s",
+      "number": "765",
+      "title": "No DeepSeek on Government Devices Act",
+      "introducedDate": "2025-02-27",
+      "summary": "Senate version prohibiting executive agencies from using DeepSeek.",
+      "status": "Introduced 2025-02-27, referred to Senate Homeland Security and Governmental Affairs; no further action found.",
+      "alignment": "same",
+      "alignmentReason": "Restricts government use of a Chinese-developed AI model.",
+      "sources": [
+        {
+          "label": "Bill text S.765",
+          "url": "https://www.congress.gov/119/bills/s765/BILLS-119s765is.htm"
+        },
+        {
+          "label": "Sen. Rosen release",
+          "url": "https://www.rosen.senate.gov/es/2025/02/27/senators-rosen-husted-ricketts-introduce-bipartisan-bill-to-protect-american-government-devices-from-prc-controlled-ai-program"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Jacky Rosen",
+            "chamber": "senate",
+            "state": "NV",
+            "district": null,
+            "party": "D"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-02-27",
+          "quote": "This bipartisan legislation takes proactive steps to ban DeepSeek on all U.S. government devices",
+          "summary": "Sponsor.",
+          "url": "https://www.congress.gov/119/bills/s765/BILLS-119s765is.htm",
+          "sourceName": "Bill text; quote from Rosen release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Jon Husted",
+            "chamber": "senate",
+            "state": "OH",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-02-27",
+          "quote": "We can't afford for U.S. officials to play into Beijing's hands by hosting this hostile bot on their devices.",
+          "summary": "Cosponsor.",
+          "url": "https://www.congress.gov/119/bills/s765/BILLS-119s765is.htm",
+          "sourceName": "Bill text; quote from Rosen release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Pete Ricketts",
+            "chamber": "senate",
+            "state": "NE",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-02-27",
+          "quote": "It should not be on government devices,",
+          "summary": "Cosponsor.",
+          "url": "https://www.congress.gov/119/bills/s765/BILLS-119s765is.htm",
+          "sourceName": "Bill text; quote from Rosen release",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-2683",
+      "congress": 119,
+      "type": "hr",
+      "number": "2683",
+      "title": "Remote Access Security Act",
+      "introducedDate": "2025-04-07",
+      "summary": "Amends the Export Control Reform Act so Commerce can control foreign persons' remote access to export-controlled items through networks or cloud computing, closing the gap where chips that cannot be bought can still be rented.",
+      "status": "Passed House 2026-01-12 under suspension, roll call 13: 369-22 (R 167-22, D 202-0; 39 not voting). HFAC had reported it 51-0 per the sponsor's floor remarks. Senate action not confirmed (as of 2026-12-11).",
+      "alignment": "same",
+      "alignmentReason": "Extends export controls from physical hardware to cloud/remote access by adversaries, the same logic as gating adversary access through online platforms.",
+      "sources": [
+        {
+          "label": "Bill text as introduced (govinfo)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2683ih/xhtml/BILLS-119hr2683ih.html"
+        },
+        {
+          "label": "House Clerk roll call 13 (2026)",
+          "url": "https://clerk.house.gov/evs/2026/roll013"
+        },
+        {
+          "label": "Congressional Record floor debate, 2026-01-12",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/html/CREC-2026-01-12-pt1-PgH621-5.htm"
+        },
+        {
+          "label": "Select Committee on China press release on House passage",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-bipartisan-legislation-to-limit-adversaries-remote-access-to-critical-technology"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Michael Lawler",
+            "chamber": "house",
+            "state": "NY",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-04-07",
+          "quote": "the CCP can access our tech through the cloud and utilize it for their own malicious purposes.",
+          "summary": "Sponsor; floor manager who demanded the recorded vote.",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/html/CREC-2026-01-12-pt1-PgH621-5.htm",
+          "sourceName": "Congressional Record",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Jasmine Crockett",
+            "chamber": "house",
+            "state": "TX",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-04-07",
+          "quote": null,
+          "summary": "Original cosponsor (state not shown on bill text page).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2683ih/xhtml/BILLS-119hr2683ih.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Rich McCormick",
+            "chamber": "house",
+            "state": "GA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-04-07",
+          "quote": null,
+          "summary": "Original cosponsor (bill text lists 'Mr. McCormick'; identified as the House member Rich McCormick, R-GA, elsewhere in this file).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2683ih/xhtml/BILLS-119hr2683ih.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": "Bill text gives surname only; Rich McCormick is the only House member named McCormick in the 119th Congress."
+        },
+        {
+          "member": {
+            "name": "Sydney Kamlager-Dove",
+            "chamber": "house",
+            "state": "CA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-04-07",
+          "quote": null,
+          "summary": "Original cosponsor.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2683ih/xhtml/BILLS-119hr2683ih.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "John Moolenaar",
+            "chamber": "house",
+            "state": "MI",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-04-07",
+          "quote": "makes it clear that cloud compute is subject to U.S. export control law",
+          "summary": "Original cosponsor; praised House passage. TRACE co-lead.",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-bipartisan-legislation-to-limit-adversaries-remote-access-to-critical-technology",
+          "sourceName": "House Select Committee on China",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Bill Huizenga",
+            "chamber": "house",
+            "state": "MI",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-04-07",
+          "quote": "you can't buy it, so you shouldn't be able to rent it either.",
+          "summary": "Original cosponsor; spoke for the bill on the floor.",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/html/CREC-2026-01-12-pt1-PgH621-5.htm",
+          "sourceName": "Congressional Record",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Gabe Amo",
+            "chamber": "house",
+            "state": "RI",
+            "district": null,
+            "party": "D"
+          },
+          "role": "supporter",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": "the remote access of technologies via network connections, including the internet or cloud computing services.",
+          "summary": "Democratic floor manager; supported the bill and criticized the administration's rescission of the AI diffusion rule and loosened chip sales to Saudi Arabia/UAE.",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/html/CREC-2026-01-12-pt1-PgH621-5.htm",
+          "sourceName": "Congressional Record",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Michael Baumgartner",
+            "chamber": "house",
+            "state": "WA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Described as a cosponsor in the floor record; spoke in support, citing surveillance, WMD-related AI training and cyber operations as high-risk uses of rented compute.",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/html/CREC-2026-01-12-pt1-PgH621-5.htm",
+          "sourceName": "Congressional Record",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Bean (FL)",
+            "chamber": "house",
+            "state": "FL",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13).",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Biggs (AZ)",
+            "chamber": "house",
+            "state": "AZ",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13).",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Biggs (SC)",
+            "chamber": "house",
+            "state": "SC",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13).",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Lauren Boebert",
+            "chamber": "house",
+            "state": "CO",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Boebert\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Josh Brecheen",
+            "chamber": "house",
+            "state": "OK",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Brecheen\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Tim Burchett",
+            "chamber": "house",
+            "state": "TN",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Burchett\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Eric Burlison",
+            "chamber": "house",
+            "state": "MO",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Burlison\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Michael Cloud",
+            "chamber": "house",
+            "state": "TX",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Cloud\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Andrew Clyde",
+            "chamber": "house",
+            "state": "GA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Clyde\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Eli Crane",
+            "chamber": "house",
+            "state": "AZ",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Crane\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Paul Gosar",
+            "chamber": "house",
+            "state": "AZ",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Gosar\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Harris (NC)",
+            "chamber": "house",
+            "state": "NC",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13).",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Diana Harshbarger",
+            "chamber": "house",
+            "state": "TN",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Harshbarger\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Higgins (LA)",
+            "chamber": "house",
+            "state": "LA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13).",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Thomas Massie",
+            "chamber": "house",
+            "state": "KY",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Massie\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Miller (IL)",
+            "chamber": "house",
+            "state": "IL",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13).",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Moore (AL)",
+            "chamber": "house",
+            "state": "AL",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13).",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Ralph Norman",
+            "chamber": "house",
+            "state": "SC",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Norman\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Scott Perry",
+            "chamber": "house",
+            "state": "PA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Perry\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Chip Roy",
+            "chamber": "house",
+            "state": "TX",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Roy\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Keith Self",
+            "chamber": "house",
+            "state": "TX",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Self\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Greg Steube",
+            "chamber": "house",
+            "state": "FL",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2026-01-12",
+          "quote": null,
+          "summary": "Voted nay on passage (roll call 13). Listed on the roll call as \"Steube\"; full name and state added by us.",
+          "url": "https://clerk.house.gov/evs/2026/roll013",
+          "sourceName": "House Clerk",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-s-1705",
+      "congress": 119,
+      "type": "s",
+      "number": "1705",
+      "title": "Chip Security Act (Senate)",
+      "introducedDate": "2025-05-08",
+      "summary": "Senate companion requiring Commerce standards for chip security mechanisms, including location verification, on export-controlled AI chips.",
+      "status": "Read twice and referred to Senate Banking Committee; no further action found (as of 2026-12-11).",
+      "alignment": "same",
+      "alignmentReason": "Same end-user verification logic as the House bill.",
+      "sources": [
+        {
+          "label": "Bill text (congress.gov)",
+          "url": "https://www.congress.gov/119/bills/s1705/BILLS-119s1705is.htm"
+        },
+        {
+          "label": "Sen. Cotton press release",
+          "url": "https://www.cotton.senate.gov/news/press-releases/cotton-introduces-bill-to-prevent-diversion-of-advanced-chips-to-americas-adversaries-and-protect-us-product-integrity"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Tom Cotton",
+            "chamber": "senate",
+            "state": "AR",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-05-08",
+          "quote": "we can continue to expand access to U.S. technology without compromising our national security",
+          "summary": "Sponsor; no original cosponsors listed in the text.",
+          "url": "https://www.cotton.senate.gov/news/press-releases/cotton-introduces-bill-to-prevent-diversion-of-advanced-chips-to-americas-adversaries-and-protect-us-product-integrity",
+          "sourceName": "Sen. Cotton press release",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-3447",
+      "congress": 119,
+      "type": "hr",
+      "number": "3447",
+      "title": "Chip Security Act (House)",
+      "introducedDate": "2025-05-15",
+      "summary": "Requires Commerce to set standards for chip security mechanisms, including location verification, on export-controlled advanced chips so diversion and smuggling to adversaries can be detected.",
+      "status": "Referred to House Foreign Affairs; Select Committee said it had 30 bipartisan cosponsors as of 2025-11-20. No committee vote found (as of 2026-12-11).",
+      "alignment": "same",
+      "alignmentReason": "Imposes verification of who/where end users of controlled AI hardware are, the hardware analogue of TRACE's identity checks.",
+      "sources": [
+        {
+          "label": "Bill text as introduced (govinfo)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3447ih/xhtml/BILLS-119hr3447ih.html"
+        },
+        {
+          "label": "Rep. Foster press release",
+          "url": "https://foster.house.gov/media/press-releases/foster-huizenga-moolenaar-krishnamoorthi-introduce-bill-stop-smuggling"
+        },
+        {
+          "label": "Select Committee on China, 2025-11-20",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-smuggling-case-shows-urgent-need-for-bipartisan-chip-security-act"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Bill Huizenga",
+            "chamber": "house",
+            "state": "MI",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-05-15",
+          "quote": "we must employ safeguards to help ensure export controls are not being circumvented",
+          "summary": "Sponsor per bill text (the Select Committee release describes Moolenaar as having introduced it).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3447ih/xhtml/BILLS-119hr3447ih.html",
+          "sourceName": "govinfo bill text; quote from foster.house.gov",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Bill Foster",
+            "chamber": "house",
+            "state": "IL",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-05-15",
+          "quote": "I know that we have the technical tools to prevent powerful AI technology from getting into the wrong hands.",
+          "summary": "Original cosponsor and co-lead; physicist who argued location verification is technically feasible.",
+          "url": "https://foster.house.gov/media/press-releases/foster-huizenga-moolenaar-krishnamoorthi-introduce-bill-stop-smuggling",
+          "sourceName": "Rep. Foster press release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "John Moolenaar",
+            "chamber": "house",
+            "state": "MI",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-05-15",
+          "quote": "we're committed to getting this legislation across the finish line and signed into law",
+          "summary": "Original cosponsor/co-lead; later cited a DOJ smuggling indictment as showing the bill's urgency.",
+          "url": "https://foster.house.gov/media/press-releases/foster-huizenga-moolenaar-krishnamoorthi-introduce-bill-stop-smuggling",
+          "sourceName": "Rep. Foster press release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Raja Krishnamoorthi",
+            "chamber": "house",
+            "state": "IL",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-05-15",
+          "quote": "This bipartisan legislation will help ensure our most advanced technologies don't end up in the wrong hands.",
+          "summary": "Original cosponsor/co-lead.",
+          "url": "https://foster.house.gov/media/press-releases/foster-huizenga-moolenaar-krishnamoorthi-introduce-bill-stop-smuggling",
+          "sourceName": "Rep. Foster press release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Rick Crawford",
+            "chamber": "house",
+            "state": "AR",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-05-15",
+          "quote": null,
+          "summary": "Original cosponsor (House Intelligence Committee chair).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3447ih/xhtml/BILLS-119hr3447ih.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Ted Lieu",
+            "chamber": "house",
+            "state": "CA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-05-15",
+          "quote": null,
+          "summary": "Original cosponsor.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3447ih/xhtml/BILLS-119hr3447ih.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Darin LaHood",
+            "chamber": "house",
+            "state": "IL",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-05-15",
+          "quote": null,
+          "summary": "Original cosponsor.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3447ih/xhtml/BILLS-119hr3447ih.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Josh Gottheimer",
+            "chamber": "house",
+            "state": "NJ",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-05-15",
+          "quote": null,
+          "summary": "Original cosponsor. TRACE sponsor.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3447ih/xhtml/BILLS-119hr3447ih.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "advanced-ai-security-readiness-act",
+      "congress": 119,
+      "type": "hr",
+      "number": null,
+      "title": "Advanced AI Security Readiness Act",
+      "introducedDate": "2025-06-12",
+      "summary": "Directs the NSA AI Security Center to produce an AI Security Playbook to protect US AI from theft and espionage, citing DeepSeek distillation.",
+      "status": "Introduced 2025-06-12 per Gottheimer release; number and later status not confirmed.",
+      "alignment": "unclear",
+      "alignmentReason": "Protects US models from Chinese theft rather than restricting access to Chinese models.",
+      "sources": [
+        {
+          "label": "Gottheimer release",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-bipartisan-colleagues-introduce-legislation-to-defend-american-ai-innovation"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Josh Gottheimer",
+            "chamber": "house",
+            "state": "NJ",
+            "district": 5,
+            "party": "D"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-06-12",
+          "quote": "We must put proper safeguards in place to defend our national security",
+          "summary": "Introduced the bill.",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-bipartisan-colleagues-introduce-legislation-to-defend-american-ai-innovation",
+          "sourceName": "Gottheimer press release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Darin LaHood",
+            "chamber": "house",
+            "state": "IL",
+            "district": 16,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-06-12",
+          "quote": "The Chinese Communist Party is aggressively targeting the United States' advanced AI technology",
+          "summary": "Co-lead.",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-bipartisan-colleagues-introduce-legislation-to-defend-american-ai-innovation",
+          "sourceName": "Gottheimer press release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "John Moolenaar",
+            "chamber": "house",
+            "state": "MI",
+            "district": 2,
+            "party": "R"
+          },
+          "role": "supporter",
+          "basis": "stated",
+          "date": "2025-06-12",
+          "quote": "It's simple: the U.S. must win the AI race.",
+          "summary": "Quoted in support in the release; not explicitly labelled cosponsor.",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-bipartisan-colleagues-introduce-legislation-to-defend-american-ai-innovation",
+          "sourceName": "Gottheimer press release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Raja Krishnamoorthi",
+            "chamber": "house",
+            "state": "IL",
+            "district": 8,
+            "party": "D"
+          },
+          "role": "supporter",
+          "basis": "stated",
+          "date": "2025-06-12",
+          "quote": "we must ensure the United States remains several steps ahead.",
+          "summary": "Quoted in support in the release; not explicitly labelled cosponsor.",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-bipartisan-colleagues-introduce-legislation-to-defend-american-ai-innovation",
+          "sourceName": "Gottheimer press release",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-4142",
+      "congress": 119,
+      "type": "hr",
+      "number": "4142",
+      "title": "No Adversarial AI Act",
+      "introducedDate": "2025-06-25",
+      "summary": "Has the Federal Acquisition Security Council list AI from foreign-adversary entities and directs executive agencies to exclude and remove listed AI from federal procurement and use, with research, counterterrorism and mission-critical exceptions.",
+      "status": "Introduced 2025-06-25, referred to House Oversight and Government Reform; no further action shown in Steptoe tracker as of Dec 2026.",
+      "alignment": "same",
+      "alignmentReason": "Bars federal use of adversary-developed AI, the same threat model (adversary-origin AI) that TRACE extends to private model platforms.",
+      "sources": [
+        {
+          "label": "Bill text (govinfo)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4142ih/xhtml/BILLS-119hr4142ih.html"
+        },
+        {
+          "label": "Select Committee on the CCP release",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/china-select-committee-launches-ai-campaign-with-legislation-to-block-ccp-linked-ai-from-us-government-use"
+        },
+        {
+          "label": "Steptoe Federal AI Legislative Tracker, Dec 2026",
+          "url": "https://www.steptoe.com/a/web/2PMZcac7Ai5vvuQ1bWYb26/steptoe-federal-ai-legislative-tracker_december-2026.pdf"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "John Moolenaar",
+            "chamber": "house",
+            "state": "MI",
+            "district": 2,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-06-25",
+          "quote": "We are in a new Cold War—and AI is the strategic technology at the center,",
+          "summary": "Introduced the bill as chair of the China Select Committee.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4142ih/xhtml/BILLS-119hr4142ih.html",
+          "sourceName": "govinfo bill text; quote from Select Committee release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Raja Krishnamoorthi",
+            "chamber": "house",
+            "state": "IL",
+            "district": 8,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-06-25",
+          "quote": "We cannot allow hostile regimes to embed their code in our most sensitive systems.",
+          "summary": "Original cosponsor; co-announced the bill as Select Committee ranking member.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4142ih/xhtml/BILLS-119hr4142ih.html",
+          "sourceName": "govinfo bill text; quote from Select Committee release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Darin LaHood",
+            "chamber": "house",
+            "state": "IL",
+            "district": 16,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-06-25",
+          "quote": null,
+          "summary": "Original cosponsor.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4142ih/xhtml/BILLS-119hr4142ih.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Ritchie Torres",
+            "chamber": "house",
+            "state": "NY",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-06-25",
+          "quote": null,
+          "summary": "Original cosponsor.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4142ih/xhtml/BILLS-119hr4142ih.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Raja Krishnamoorthi",
+            "chamber": "house",
+            "state": "IL",
+            "district": null,
+            "party": "D"
+          },
+          "role": "supporter",
+          "basis": "stated",
+          "date": "2025-06-25",
+          "quote": "We cannot allow hostile regimes to embed their code in our most sensitive systems.",
+          "summary": "Co-lead (then Ranking Member of the Select Committee).",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/china-select-committee-launches-ai-campaign-with-legislation-to-block-ccp-linked-ai-from-us-government-use",
+          "sourceName": "China Select Committee",
+          "reasoning": "Points toward support for TRACE's adversary-model premise; not a statement on TRACE."
+        }
+      ]
+    },
+    {
+      "id": "119-s-2177",
+      "congress": 119,
+      "type": "s",
+      "number": "2177",
+      "title": "No Adversarial AI Act of 2025",
+      "introducedDate": "2025-06-25",
+      "summary": "Senate companion to H.R. 4142, barring federal agencies from acquiring or using AI developed by foreign-adversary entities.",
+      "status": "Introduced 2025-06-25; no later action listed (AIP tracker; Steptoe tracker Dec 2026 shows 'Introduced').",
+      "alignment": "same",
+      "alignmentReason": "Same adversary-origin AI restriction as H.R. 4142, applied to federal agencies.",
+      "sources": [
+        {
+          "label": "Sen. Rick Scott release",
+          "url": "https://www.rickscott.senate.gov/2025/6/sen-rick-scott-leads-legislation-to-stop-u-s-government-agencies-from-using-adversarial-ai-technology"
+        },
+        {
+          "label": "AIP FYI bill tracker S.2177",
+          "url": "https://www.aip.org/fyi/federal-science-bill-tracker/119th/senate-2177"
+        },
+        {
+          "label": "Steptoe tracker Dec 2026",
+          "url": "https://www.steptoe.com/a/web/2PMZcac7Ai5vvuQ1bWYb26/steptoe-federal-ai-legislative-tracker_december-2026.pdf"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Rick Scott",
+            "chamber": "senate",
+            "state": "FL",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-06-25",
+          "quote": "The Communist Chinese regime will use any means necessary to spy, steal, and undermine the United States",
+          "summary": "Leads the Senate bill; release says federal agencies using these platforms is dangerous.",
+          "url": "https://www.rickscott.senate.gov/2025/6/sen-rick-scott-leads-legislation-to-stop-u-s-government-agencies-from-using-adversarial-ai-technology",
+          "sourceName": "Sen. Rick Scott press release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Gary Peters",
+            "chamber": "senate",
+            "state": "MI",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-06-25",
+          "quote": "This legislation helps safeguard U.S. government systems from AI developed by foreign adversaries",
+          "summary": "Joined the introduction and said he is proud to support it; AIP lists him as a primary sponsor and its tally shows one Democratic cosponsor.",
+          "url": "https://www.rickscott.senate.gov/2025/6/sen-rick-scott-leads-legislation-to-stop-u-s-government-agencies-from-using-adversarial-ai-technology",
+          "sourceName": "Sen. Rick Scott press release; AIP tracker",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-1",
+      "congress": 119,
+      "type": "hr",
+      "number": "1",
+      "title": "Senate amendment striking the 10-year state AI-law moratorium from the 2025 reconciliation bill (Blackburn–Cantwell amendment)",
+      "introducedDate": "2025-06-30",
+      "summary": "Struck the provision that would have barred enforcement of state AI laws for ten years from the One Big Beautiful Bill reconciliation package.",
+      "status": "Adopted 99-1 in the Senate on 1 Jul 2025 (Tillis the lone nay). The senate.gov roll-call page was not read; the reconciliation bill number H.R. 1 is from general knowledge, not a fetched page.",
+      "alignment": "unclear",
+      "alignmentReason": "A vote or position on preempting state AI laws is not a position on TRACE; it signals general appetite for (or resistance to) AI regulation and federal-vs-state control.",
+      "sources": [
+        {
+          "label": "Route Fifty, 2 Jul 2025",
+          "url": "https://www.route-fifty.com/artificial-intelligence/2025/07/senate-overwhelmingly-passes-amendment-removing-state-ai-moratorium/406469/"
+        },
+        {
+          "label": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/senate-pulls-ai-regulatory-ban-from-gop-bill-after-complaints-from-states"
+        },
+        {
+          "label": "TIME",
+          "url": "https://www.time.com/7299044/senators-reject-10-year-ban-on-state-level-ai-regulation-in-blow-to-big-tech/"
+        },
+        {
+          "label": "Senate Commerce release",
+          "url": "https://www.commerce.senate.gov/2025/7/senate-strikes-ai-moratorium-from-budget-reconciliation-bill-in-overwhelming-99-1-vote/"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Marsha Blackburn",
+            "chamber": "senate",
+            "state": "TN",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-07-01",
+          "quote": "the current language is not acceptable to those who need these protections the most.",
+          "summary": "Spearheaded the amendment after talks with Cruz on a 5-year compromise failed.",
+          "url": "https://www.route-fifty.com/artificial-intelligence/2025/07/senate-overwhelmingly-passes-amendment-removing-state-ai-moratorium/406469/",
+          "sourceName": "Route Fifty",
+          "reasoning": "Her objection centred on child, creator and conservative protections, not open-source; she later led a 2026 preemption draft. Bears on TRACE only indirectly."
+        },
+        {
+          "member": {
+            "name": "Maria Cantwell",
+            "chamber": "senate",
+            "state": "WA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-07-01",
+          "quote": "The Senate came together tonight to say that we can't just run over good state consumer protection laws,",
+          "summary": "Co-led the amendment; said a national federal AI framework could be developed.",
+          "url": "https://www.commerce.senate.gov/2025/7/senate-strikes-ai-moratorium-from-budget-reconciliation-bill-in-overwhelming-99-1-vote/",
+          "sourceName": "Senate Commerce Committee release",
+          "reasoning": "Pro-state consumer protection; no view on open models shown."
+        },
+        {
+          "member": {
+            "name": "Susan Collins",
+            "chamber": "senate",
+            "state": "ME",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-06-30",
+          "quote": null,
+          "summary": "Listed as cosponsor of the amendment.",
+          "url": "https://www.route-fifty.com/artificial-intelligence/2025/07/senate-overwhelmingly-passes-amendment-removing-state-ai-moratorium/406469/",
+          "sourceName": "Route Fifty",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Edward Markey",
+            "chamber": "senate",
+            "state": "MA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-07-01",
+          "quote": "This 99-1 vote sent a clear message that Congress will not sell out our kids and local communities.",
+          "summary": "Cosponsor; welcomed the result.",
+          "url": "https://www.route-fifty.com/artificial-intelligence/2025/07/senate-overwhelmingly-passes-amendment-removing-state-ai-moratorium/406469/",
+          "sourceName": "Route Fifty",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Thom Tillis",
+            "chamber": "senate",
+            "state": "NC",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-nay",
+          "basis": "stated",
+          "date": "2025-07-01",
+          "quote": null,
+          "summary": "Only senator to vote against striking the moratorium; TIME cites a source saying the vote may have been a mistake.",
+          "url": "https://www.pbs.org/newshour/politics/senate-pulls-ai-regulatory-ban-from-gop-bill-after-complaints-from-states",
+          "sourceName": "PBS NewsHour",
+          "reasoning": "Should not be read as a considered pro-preemption stance given the reported possible mistake."
+        },
+        {
+          "member": {
+            "name": "Ted Cruz",
+            "chamber": "senate",
+            "state": "TX",
+            "district": null,
+            "party": "R"
+          },
+          "role": "voted-yea",
+          "basis": "inferred",
+          "date": "2025-07-01",
+          "quote": "preserves the rights of states to protect consumers and content creators without giving the Left a backdoor to push their woke social agenda through AI regulation.",
+          "summary": "Led the moratorium provision and defended it; negotiated a failed 5-year compromise with Blackburn. With Tillis the only nay in a 99-1 vote, Cruz is inferred to have voted to strike.",
+          "url": "https://www.route-fifty.com/artificial-intelligence/2025/07/senate-overwhelmingly-passes-amendment-removing-state-ai-moratorium/406469/",
+          "sourceName": "Route Fifty",
+          "reasoning": "Vote inferred from the 99-1 tally (TIME says the tally implies it). Cruz is the leading Senate voice against heavy AI regulation; could oppose TRACE as burdensome, or back it on China grounds. Unclear."
+        }
+      ]
+    },
+    {
+      "id": "gain-ai-act-guaranteeing-access-and-innovation-for-national-",
+      "congress": 119,
+      "type": "s",
+      "number": null,
+      "title": "GAIN AI Act (Guaranteeing Access and Innovation for National Artificial Intelligence Act)",
+      "introducedDate": "2025-11-06",
+      "summary": "Would require exporters of advanced AI chips to China and other countries of concern to show U.S. customers get priority access first. Adopted as a Senate NDAA amendment before being introduced as a standalone bill.",
+      "status": "Adopted in the Senate FY2026 NDAA via manager's package (Senate passed NDAA 77-20, Oct 2025); dropped from the final FY2026 NDAA (reported 2025-12-09) amid White House opposition; standalone bill introduced 2025-11-06, number not confirmed (as of 2026-12-11).",
+      "alignment": "same",
+      "alignmentReason": "Backers favoured restricting AI hardware flows to China, a restriction-minded stance consistent with TRACE.",
+      "sources": [
+        {
+          "label": "Senate Banking minority release on introduction",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-cotton-schumer-mccormick-coons-introduce-landmark-bipartisan-gain-ai-act-to-maintain-us-position-as-worlds-leader-in-critical-artificial-intelligence-chips"
+        },
+        {
+          "label": "Washington Technology on Senate NDAA passage",
+          "url": "https://www.washingtontechnology.com/companies/2025/10/ai-export-control-bill-passes-senate-ndaa-amendment/408798/?oref=wt-next-story"
+        },
+        {
+          "label": "Warren statement on Senate passage",
+          "url": "https://www.banking.senate.gov/newsroom/minority/statement-by-senator-elizabeth-warren-on-senate-passage-of-landmark-bipartisan-gain-ai-act"
+        },
+        {
+          "label": "Axios: White House moves to block bill",
+          "url": "https://www.axios.com/2025/11/19/white-house-block-bill-restricting-ai-chip-exports"
+        },
+        {
+          "label": "AOL/Hill: NDAA includes and excludes",
+          "url": "https://www.aol.com/news/key-tech-provisions-ndaa-includes-110000673.html"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Jim Banks",
+            "chamber": "senate",
+            "state": "IN",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2025-11-06",
+          "quote": "The GAIN AI Act is simply an American first amendment to the NDAA defense bill.",
+          "summary": "Sponsor of the amendment and standalone bill.",
+          "url": "https://www.washingtontechnology.com/companies/2025/10/ai-export-control-bill-passes-senate-ndaa-amendment/408798/?oref=wt-next-story",
+          "sourceName": "Washington Technology",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Elizabeth Warren",
+            "chamber": "senate",
+            "state": "MA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-11-06",
+          "quote": "American customers — including small businesses and startups — shouldn't be forced to wait in line",
+          "summary": "Co-lead; issued statement on Senate adoption 2025-10-09.",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-cotton-schumer-mccormick-coons-introduce-landmark-bipartisan-gain-ai-act-to-maintain-us-position-as-worlds-leader-in-critical-artificial-intelligence-chips",
+          "sourceName": "Senate Banking Committee (minority)",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Tom Cotton",
+            "chamber": "senate",
+            "state": "AR",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-11-06",
+          "quote": null,
+          "summary": "Named as an introducing senator (page lists 'R-AK', apparently a typo for Arkansas).",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-cotton-schumer-mccormick-coons-introduce-landmark-bipartisan-gain-ai-act-to-maintain-us-position-as-worlds-leader-in-critical-artificial-intelligence-chips",
+          "sourceName": "Senate Banking Committee (minority)",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Chuck Schumer",
+            "chamber": "senate",
+            "state": "NY",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-11-06",
+          "quote": "The bipartisan GAIN AI Act would ensure that all American innovators, from universities to industry of all size",
+          "summary": "Named as an introducing senator (Minority Leader).",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-cotton-schumer-mccormick-coons-introduce-landmark-bipartisan-gain-ai-act-to-maintain-us-position-as-worlds-leader-in-critical-artificial-intelligence-chips",
+          "sourceName": "Senate Banking Committee (minority)",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Dave McCormick",
+            "chamber": "senate",
+            "state": "PA",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-11-06",
+          "quote": null,
+          "summary": "Named as an introducing senator.",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-cotton-schumer-mccormick-coons-introduce-landmark-bipartisan-gain-ai-act-to-maintain-us-position-as-worlds-leader-in-critical-artificial-intelligence-chips",
+          "sourceName": "Senate Banking Committee (minority)",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Chris Coons",
+            "chamber": "senate",
+            "state": "DE",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2025-11-06",
+          "quote": "Winning the remainder of the 21st Century rests on America's ability to win the AI race,",
+          "summary": "Named as an introducing senator.",
+          "url": "https://www.banking.senate.gov/newsroom/minority/banks-warren-cotton-schumer-mccormick-coons-introduce-landmark-bipartisan-gain-ai-act-to-maintain-us-position-as-worlds-leader-in-critical-artificial-intelligence-chips",
+          "sourceName": "Senate Banking Committee (minority)",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-8283",
+      "congress": 119,
+      "type": "hr",
+      "number": "8283",
+      "title": "Deterring American AI Model Theft Act of 2026",
+      "introducedDate": "2026-04-15",
+      "summary": "Directs State and Commerce to identify and publicly list foreign entities that extract technical features of closed-source U.S. AI models (distillation/model theft), and authorizes Entity List designations and IEEPA sanctions against them.",
+      "status": "Reported as amended by House Foreign Affairs 43-0 on 2026-04-22; CBO estimate published. Floor status not confirmed (as of 2026-12-11).",
+      "alignment": "same",
+      "alignmentReason": "Treats adversary access to US models as a national-security threat warranting legal controls on who can use models.",
+      "sources": [
+        {
+          "label": "govinfo H.R.8283",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr8283ih"
+        },
+        {
+          "label": "Bill text as introduced (govinfo)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8283ih/xhtml/BILLS-119hr8283ih.html"
+        },
+        {
+          "label": "HFAC markup summary 2026-04-22",
+          "url": "https://docs.house.gov/meetings/FA/FA00/20260422/119191/HMKP-119-FA00-20260422-SD002.pdf"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Bill Huizenga",
+            "chamber": "house",
+            "state": "MI",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-04-15",
+          "quote": null,
+          "summary": "Sponsor.",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr8283ih",
+          "sourceName": "govinfo",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "John Moolenaar",
+            "chamber": "house",
+            "state": "MI",
+            "district": 2,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-04-15",
+          "quote": null,
+          "summary": "Cosponsor.",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr8283ih",
+          "sourceName": "govinfo",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-9546",
+      "congress": 119,
+      "type": "hr",
+      "number": "9546",
+      "title": "Cloud Security Act",
+      "introducedDate": "2026-06-30",
+      "summary": "Amends the Stored Communications Act so cloud providers may disclose customer records to Commerce, in good faith, about AI-capable cloud products (IaaS/PaaS/SaaS using covered chips) used by specified foreign entities, for export-control compliance. It does not itself impose a know-your-customer mandate.",
+      "status": "Introduced 2026-06-30 (release dated 2026-06-26), referred to House Judiciary; no further action found.",
+      "alignment": "same",
+      "alignmentReason": "Built on knowing who the customer is; Moolenaar framed it around platforms verifying user identity, the core TRACE mechanism.",
+      "sources": [
+        {
+          "label": "govinfo H.R.9546",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr9546ih"
+        },
+        {
+          "label": "Gottheimer release",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-bill-to-close-loophole-in-advanced-ai-chip-export-controls"
+        },
+        {
+          "label": "China Select Committee release",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-gottheimer-lead-bipartisan-legislation-to-close-loophole-in-advanced-ai-chip-export-controls"
+        },
+        {
+          "label": "Bill text as introduced (govinfo)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9546ih/xhtml/BILLS-119hr9546ih.html"
+        },
+        {
+          "label": "Axios, 26 Jun 2026",
+          "url": "https://axios.com/2026/06/26/gottheimer-moolenaar-ai-cloud-security-bill"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Josh Gottheimer",
+            "chamber": "house",
+            "state": "NJ",
+            "district": 5,
+            "party": "D"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-06-26",
+          "quote": "We can't let our adversaries — especially China — dodge our export controls by simply renting what they can't buy,",
+          "summary": "Sponsor.",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-bill-to-close-loophole-in-advanced-ai-chip-export-controls",
+          "sourceName": "Gottheimer press release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "John Moolenaar",
+            "chamber": "house",
+            "state": "MI",
+            "district": 2,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-06-26",
+          "quote": "simply verifying the identity of their users.",
+          "summary": "Cosponsor; said cloud platforms should protect national security by verifying user identity.",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-gottheimer-lead-bipartisan-legislation-to-close-loophole-in-advanced-ai-chip-export-controls",
+          "sourceName": "China Select Committee press release",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "John Moolenaar",
+            "chamber": "house",
+            "state": "MI",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-06-26",
+          "quote": null,
+          "summary": "Co-sponsor of the cloud-access reporting bill.",
+          "url": "https://axios.com/2026/06/26/gottheimer-moolenaar-ai-cloud-security-bill",
+          "sourceName": "Axios",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-s-5252",
+      "congress": 119,
+      "type": "s",
+      "number": "5252",
+      "title": "Blocking Large-scale Adversarial Distillation Efforts (BLADE) Act of 2026",
+      "introducedDate": "2026-08-05",
+      "summary": "Has Commerce identify persons in China, Russia and other designated countries running model-extraction attacks or selling fraudulent accounts to evade access controls, list them publicly and sanction them.",
+      "status": "Introduced 2026-08-05, referred to Senate Banking; no further action found.",
+      "alignment": "same",
+      "alignmentReason": "Treats evading identity verification and location controls to reach US models as sanctionable, a premise consistent with TRACE's KYC approach.",
+      "sources": [
+        {
+          "label": "Bill text S.5252",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5252is/xhtml/BILLS-119s5252is.html"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Bill Hagerty",
+            "chamber": "senate",
+            "state": "TN",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-08-05",
+          "quote": null,
+          "summary": "Sponsor.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5252is/xhtml/BILLS-119s5252is.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Andy Kim",
+            "chamber": "senate",
+            "state": "NJ",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-08-05",
+          "quote": null,
+          "summary": "Cosponsor.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5252is/xhtml/BILLS-119s5252is.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Tim Scott",
+            "chamber": "senate",
+            "state": "SC",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-08-05",
+          "quote": null,
+          "summary": "Cosponsor.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5252is/xhtml/BILLS-119s5252is.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Catherine Cortez Masto",
+            "chamber": "senate",
+            "state": "NV",
+            "district": null,
+            "party": "D"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": "2026-08-05",
+          "quote": null,
+          "summary": "Cosponsor.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5252is/xhtml/BILLS-119s5252is.html",
+          "sourceName": "govinfo bill text",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-10152",
+      "congress": 119,
+      "type": "hr",
+      "number": "10152",
+      "title": "Open-Source AI Leadership Act",
+      "introducedDate": "2026-08-27",
+      "summary": "Directs Commerce to identify barriers to adoption of US open-weight models, create a single point of contact to promote them, and publicize risks of Chinese models; includes a rule of construction that it does not authorize Commerce to ban or restrict open AI models.",
+      "status": "Passed E&C Commerce, Manufacturing and Trade Subcommittee by voice vote (early Sept 2026); ordered reported by full Energy and Commerce Committee 16 Sept 2026; CBO estimate 1 Dec 2026; no floor vote found (as of 2026-12-11).",
+      "alignment": "unclear",
+      "alignmentReason": "Promotes U.S. open-weight models and bars Commerce from using the bill to restrict open models, while its sponsor has called leading open-source companies intertwined with the CCP. Shown for context; not read as pointing either way on TRACE.",
+      "sources": [
+        {
+          "label": "The Star (SCMP) report",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/06/congress-advances-new-bill-to-give-us-edge-in-open-source-ai-race-with-china"
+        },
+        {
+          "label": "Bill text (govinfo, introduced)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10152ih/html/BILLS-119hr10152ih.htm"
+        },
+        {
+          "label": "Evans press release, 1 Sept 2026",
+          "url": "https://gabeevans.house.gov/media/press-releases/rep-gabe-evans-open-source-ai-leadership-act-passes-energy-commerce"
+        },
+        {
+          "label": "CBO estimate",
+          "url": "https://www.cbo.gov/system/files/2026-12/hr10152.pdf"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Gabe Evans",
+            "chamber": "house",
+            "state": "CO",
+            "district": null,
+            "party": "R"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": "This legislation targets a serious problem.",
+          "summary": "Sponsor; said leading open-source companies are deeply intertwined with the CCP.",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/06/congress-advances-new-bill-to-give-us-edge-in-open-source-ai-race-with-china",
+          "sourceName": "The Star / SCMP",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Gus Bilirakis",
+            "chamber": "house",
+            "state": "FL",
+            "district": null,
+            "party": "R"
+          },
+          "role": "supporter",
+          "basis": "inferred",
+          "date": "2026-09",
+          "quote": "direct the Commerce Department to get serious about where our supply chains are vulnerable",
+          "summary": "Chaired the subcommittee markup that advanced the bill by voice vote and praised the package of bills.",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/06/congress-advances-new-bill-to-give-us-edge-in-open-source-ai-race-with-china",
+          "sourceName": "The Star / SCMP",
+          "reasoning": "His praise covered all 12 bills marked up; no statement specific to H.R. 10152 was read."
+        },
+        {
+          "member": {
+            "name": "Gus Bilirakis",
+            "chamber": "house",
+            "state": "FL",
+            "district": null,
+            "party": "R"
+          },
+          "role": "supporter",
+          "basis": "inferred",
+          "date": "2026-09-06",
+          "quote": null,
+          "summary": "Subcommittee chair who held the markup that advanced the bill with 11 others.",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/06/congress-advances-new-bill-to-give-us-edge-in-open-source-ai-race-with-china",
+          "sourceName": "The Star / SCMP",
+          "reasoning": "Chairing the markup that advanced the bill by voice vote shows procedural support, not a stated position on its substance. Party and state not shown on the page read, left null."
+        },
+        {
+          "member": {
+            "name": "Lori Trahan",
+            "chamber": "house",
+            "state": "MA",
+            "district": null,
+            "party": "D"
+          },
+          "role": "supporter",
+          "basis": "inferred",
+          "date": "2026-09-06",
+          "quote": "single biggest threat to a dynamic American open source ecosystem.",
+          "summary": "Said her concerns with the bill's wording are fixable; called uncertainty over the administration's AI regulatory approach the biggest threat to the open-source ecosystem.",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/06/congress-advances-new-bill-to-give-us-edge-in-open-source-ai-race-with-china",
+          "sourceName": "The Star / SCMP",
+          "reasoning": "Conditional support inferred from her saying concerns can be fixed; she voiced a pro-open-source framing."
+        }
+      ]
+    },
+    {
+      "id": "119-hr-10670",
+      "congress": 119,
+      "type": "hr",
+      "number": "10670",
+      "title": "China FIREWALL Act of 2026",
+      "introducedDate": "2026-10-01",
+      "summary": "Directs federal agencies to remove and stop buying AI applications developed by a foreign entity of concern or built on such an entity's foundation model, with OMB standards and limited exceptions.",
+      "status": "Introduced 2026-10-01, referred to House Oversight; no further action as of 2026-12-11 (Quiver).",
+      "alignment": "same",
+      "alignmentReason": "Targets software built on adversary foundation models, the same model-provenance concept TRACE uses.",
+      "sources": [
+        {
+          "label": "Quiver H.R.10670",
+          "url": "https://www.quiverquant.com/bills/119/hr-10670"
+        },
+        {
+          "label": "congress.net coverage",
+          "url": "https://congress.net/congressman-gottheimer-introduces-two-bipartisan-bills-to-strengthen-ai-security-and-restrict-chinese-ai-access/"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Josh Gottheimer",
+            "chamber": "house",
+            "state": "NJ",
+            "district": 5,
+            "party": "D"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-10-01",
+          "quote": null,
+          "summary": "Sponsor; announced the bill with the American AI Security Act in September 2026 as expanding DeepSeek restrictions to all Chinese-developed AI in government.",
+          "url": "https://www.quiverquant.com/bills/119/hr-10670",
+          "sourceName": "Quiver bill page; congress.net",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Nick LaLota",
+            "chamber": "house",
+            "state": "NY",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Listed as cosponsor.",
+          "url": "https://www.quiverquant.com/bills/119/hr-10670",
+          "sourceName": "Quiver bill page",
+          "reasoning": null
+        }
+      ]
+    },
+    {
+      "id": "119-hr-10981",
+      "congress": 119,
+      "type": "hr",
+      "number": "10981",
+      "title": "American AI Security Act",
+      "introducedDate": "2026-11-10",
+      "summary": "Would require NSA pre-deployment security review of large covered foundation models, with Commerce rules, civil penalties, a new AI security review court and preemption of some state laws.",
+      "status": "Introduced 2026-11-10, referred to Energy and Commerce and Intelligence; no further action as of 2026-12-11 (Quiver).",
+      "alignment": "unclear",
+      "alignmentReason": "A frontier-model safety review rather than an adversary-origin restriction, though it signals willingness to gate model release on national-security grounds.",
+      "sources": [
+        {
+          "label": "Quiver H.R.10981",
+          "url": "https://www.quiverquant.com/bills/119/hr-10981"
+        },
+        {
+          "label": "congress.net coverage",
+          "url": "https://congress.net/congressman-gottheimer-introduces-two-bipartisan-bills-to-strengthen-ai-security-and-restrict-chinese-ai-access/"
+        }
+      ],
+      "members": [
+        {
+          "member": {
+            "name": "Josh Gottheimer",
+            "chamber": "house",
+            "state": "NJ",
+            "district": 5,
+            "party": "D"
+          },
+          "role": "sponsor",
+          "basis": "stated",
+          "date": "2026-11-10",
+          "quote": null,
+          "summary": "Sponsor; said there are no mandatory pre-deployment testing requirements for frontier models.",
+          "url": "https://www.quiverquant.com/bills/119/hr-10981",
+          "sourceName": "Quiver bill page",
+          "reasoning": null
+        },
+        {
+          "member": {
+            "name": "Michael Lawler",
+            "chamber": "house",
+            "state": "NY",
+            "district": null,
+            "party": "R"
+          },
+          "role": "cosponsor",
+          "basis": "stated",
+          "date": null,
+          "quote": null,
+          "summary": "Listed as cosponsor.",
+          "url": "https://www.quiverquant.com/bills/119/hr-10981",
+          "sourceName": "Quiver bill page",
+          "reasoning": null
+        }
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "id": "josh-gottheimer-2026-12-09-0",
+      "member": {
+        "name": "Josh Gottheimer",
+        "chamber": "house",
+        "state": "NJ",
+        "district": 5,
+        "party": "D"
+      },
+      "stance": "favours-restriction",
+      "scope": "bill",
+      "type": "statement",
+      "date": "2026-12-09",
+      "quote": null,
+      "summary": "Lead sponsor of the TRACE Act, which would require platforms like Hugging Face and GitHub to verify identity of people uploading or downloading covered models, with Commerce rules and fines up to $50,000 for platforms and $10,000 for users.",
+      "url": "https://www.diariobitcoin.com/regulacion/ee-uu-propone-verificar-quien-descarga-modelos-de-ia-de-alto-riesgo/",
+      "sourceName": "Diario Bitcoin",
+      "basis": "stated",
+      "reasoning": null
+    },
+    {
+      "id": "john-moolenaar-2026-12-09-1",
+      "member": {
+        "name": "John Moolenaar",
+        "chamber": "house",
+        "state": "MI",
+        "district": 2,
+        "party": "R"
+      },
+      "stance": "favours-restriction",
+      "scope": "bill",
+      "type": "statement",
+      "date": "2026-12-09",
+      "quote": null,
+      "summary": "Co-lead of the TRACE Act with Gottheimer.",
+      "url": "https://www.diariobitcoin.com/regulacion/ee-uu-propone-verificar-quien-descarga-modelos-de-ia-de-alto-riesgo/",
+      "sourceName": "Diario Bitcoin",
+      "basis": "stated",
+      "reasoning": null
+    },
+    {
+      "id": "john-moolenaar-2026-06-26-2",
+      "member": {
+        "name": "John Moolenaar",
+        "chamber": "house",
+        "state": "MI",
+        "district": 2,
+        "party": "R"
+      },
+      "stance": "favours-restriction",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-06-26",
+      "quote": "simply verifying the identity of their users.",
+      "summary": "Argued cloud platforms should verify user identity to stop China gaining backdoor access to US compute.",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-gottheimer-lead-bipartisan-legislation-to-close-loophole-in-advanced-ai-chip-export-controls",
+      "sourceName": "China Select Committee release",
+      "basis": "stated",
+      "reasoning": null
+    },
+    {
+      "id": "andrew-garbarino-2026-11-20-3",
+      "member": {
+        "name": "Andrew Garbarino",
+        "chamber": "house",
+        "state": "NY",
+        "district": null,
+        "party": "R"
+      },
+      "stance": "favours-restriction",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-11-20",
+      "quote": null,
+      "summary": "With Moolenaar released a joint report urging expanded federal restrictions beyond DeepSeek, keeping PRC models out of contract work and critical infrastructure, model provenance standards, and a national push for American open-weight AI.",
+      "url": "https://letsdatascience.com/news/house-chairmen-urge-removing-chinese-open-weight-ai-from-fed-cbe217a7",
+      "sourceName": "Let's Data Science",
+      "basis": "stated",
+      "reasoning": null
+    },
+    {
+      "id": "john-moolenaar-2026-11-20-4",
+      "member": {
+        "name": "John Moolenaar",
+        "chamber": "house",
+        "state": "MI",
+        "district": 2,
+        "party": "R"
+      },
+      "stance": "favours-restriction",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-11-20",
+      "quote": null,
+      "summary": "Co-released the Homeland Security / China Select Committee report urging restrictions on PRC-developed models and provenance standards.",
+      "url": "https://letsdatascience.com/news/house-chairmen-urge-removing-chinese-open-weight-ai-from-fed-cbe217a7",
+      "sourceName": "Let's Data Science",
+      "basis": "stated",
+      "reasoning": null
+    },
+    {
+      "id": "tom-cotton-2026-07-29-5",
+      "member": {
+        "name": "Tom Cotton",
+        "chamber": "senate",
+        "state": "AR",
+        "district": null,
+        "party": "R"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-07-29",
+      "quote": "Actively nurture an open AI ecosystem in the U.S. to rival Communist China's.",
+      "summary": "Letter to Commerce asking to extend the DeepSeek ban to other Chinese models and to contractors, while nurturing a US open AI ecosystem; did not call for download limits.",
+      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-to-lutnick-combat-communist-chinas-ai-diffusion-strategy",
+      "sourceName": "Sen. Cotton press release",
+      "basis": "stated",
+      "reasoning": null
+    },
+    {
+      "id": "lori-trahan-2026-09-6",
+      "member": {
+        "name": "Lori Trahan",
+        "chamber": "house",
+        "state": "MA",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "defends-open",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-09",
+      "quote": null,
+      "summary": "Said uncertainty from the administration's ad hoc, opaque approach to AI is the biggest threat to a dynamic US open-source ecosystem; had fixable concerns about H.R. 10152's wording.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/06/congress-advances-new-bill-to-give-us-edge-in-open-source-ai-race-with-china",
+      "sourceName": "The Star / SCMP",
+      "basis": "stated",
+      "reasoning": "Role marks her stated concerns about the wording of H.R. 10152 and the administration's approach; she called the concerns fixable and did not oppose the bill outright. No statement on TRACE found."
+    },
+    {
+      "id": "kirsten-gillibrand-2026-08-03-7",
+      "member": {
+        "name": "Kirsten Gillibrand",
+        "chamber": "senate",
+        "state": "NY",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-08-03",
+      "quote": "ad hoc and unpredictable",
+      "summary": "Co-signed letter questioning the administration's process for restricting access to advanced AI models, asking for due-process standards and warning restrictions could push users to Chinese models; noted a company had no reliable way to verify users' nationality in real time.",
+      "url": "https://www.gillibrand.senate.gov/wp-content/uploads/2026/08/Senate-AI-Model-Access-Letter.pdf",
+      "sourceName": "Senate AI Model Access Letter (PDF)",
+      "basis": "stated",
+      "reasoning": "Role 'supporter' here means signatory of the letter; the letter is not about TRACE."
+    },
+    {
+      "id": "adam-b-schiff-2026-08-03-8",
+      "member": {
+        "name": "Adam Schiff",
+        "chamber": "senate",
+        "state": "CA",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-08-03",
+      "quote": "ad hoc and unpredictable",
+      "summary": "Co-signed letter questioning the administration's process for restricting access to advanced AI models, asking for due-process standards and warning restrictions could push users to Chinese models; noted a company had no reliable way to verify users' nationality in real time.",
+      "url": "https://www.gillibrand.senate.gov/wp-content/uploads/2026/08/Senate-AI-Model-Access-Letter.pdf",
+      "sourceName": "Senate AI Model Access Letter (PDF)",
+      "basis": "stated",
+      "reasoning": "Role 'supporter' here means signatory of the letter; the letter is not about TRACE."
+    },
+    {
+      "id": "mark-r-warner-2026-08-03-9",
+      "member": {
+        "name": "Mark Warner",
+        "chamber": "senate",
+        "state": "VA",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-08-03",
+      "quote": "ad hoc and unpredictable",
+      "summary": "Co-signed letter questioning the administration's process for restricting access to advanced AI models, asking for due-process standards and warning restrictions could push users to Chinese models; noted a company had no reliable way to verify users' nationality in real time.",
+      "url": "https://www.gillibrand.senate.gov/wp-content/uploads/2026/08/Senate-AI-Model-Access-Letter.pdf",
+      "sourceName": "Senate AI Model Access Letter (PDF)",
+      "basis": "stated",
+      "reasoning": "Role 'supporter' here means signatory of the letter; the letter is not about TRACE."
+    },
+    {
+      "id": "christopher-a-coons-2026-08-03-10",
+      "member": {
+        "name": "Christopher Coons",
+        "chamber": "senate",
+        "state": "DE",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-08-03",
+      "quote": "ad hoc and unpredictable",
+      "summary": "Co-signed letter questioning the administration's process for restricting access to advanced AI models, asking for due-process standards and warning restrictions could push users to Chinese models; noted a company had no reliable way to verify users' nationality in real time.",
+      "url": "https://www.gillibrand.senate.gov/wp-content/uploads/2026/08/Senate-AI-Model-Access-Letter.pdf",
+      "sourceName": "Senate AI Model Access Letter (PDF)",
+      "basis": "stated",
+      "reasoning": "Role 'supporter' here means signatory of the letter; the letter is not about TRACE."
+    },
+    {
+      "id": "mark-kelly-2026-08-03-11",
+      "member": {
+        "name": "Mark Kelly",
+        "chamber": "senate",
+        "state": "AZ",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-08-03",
+      "quote": "ad hoc and unpredictable",
+      "summary": "Co-signed letter questioning the administration's process for restricting access to advanced AI models, asking for due-process standards and warning restrictions could push users to Chinese models; noted a company had no reliable way to verify users' nationality in real time.",
+      "url": "https://www.gillibrand.senate.gov/wp-content/uploads/2026/08/Senate-AI-Model-Access-Letter.pdf",
+      "sourceName": "Senate AI Model Access Letter (PDF)",
+      "basis": "stated",
+      "reasoning": "Role 'supporter' here means signatory of the letter; the letter is not about TRACE."
+    },
+    {
+      "id": "michael-mccaul-2024-05-22-12",
+      "member": {
+        "name": "Michael McCaul",
+        "chamber": "house",
+        "state": "TX",
+        "district": 10,
+        "party": "R"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2024-05-22",
+      "quote": "without stifling U.S. innovation or affecting open-source models.",
+      "summary": "Framed AI export controls as aimed at closed systems and explicitly not at open-source models — a line TRACE opponents may invoke, since TRACE reaches open-model platforms.",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mccaul-s-enforce-act-passes-out-committee-with-broad-bipartisan-support-43-3",
+      "sourceName": "House Foreign Affairs Committee",
+      "basis": "stated",
+      "reasoning": null
+    },
+    {
+      "id": "lori-trahan-2026-09-06-13",
+      "member": {
+        "name": "Lori Trahan",
+        "chamber": "house",
+        "state": "MA",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "defends-open",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-09-06",
+      "quote": "single biggest threat to a dynamic American open source ecosystem.",
+      "summary": "Defends the U.S. open-source AI ecosystem and sees regulatory uncertainty as its main threat.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/06/congress-advances-new-bill-to-give-us-edge-in-open-source-ai-race-with-china",
+      "sourceName": "The Star / SCMP",
+      "basis": "stated",
+      "reasoning": null
+    },
+    {
+      "id": "bill-huizenga-2026-01-12-14",
+      "member": {
+        "name": "Bill Huizenga",
+        "chamber": "house",
+        "state": "MI",
+        "district": null,
+        "party": "R"
+      },
+      "stance": "favours-restriction",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2026-01-12",
+      "quote": "you can't buy it, so you shouldn't be able to rent it either.",
+      "summary": "Consistent proponent of closing access loopholes for adversaries across chips, cloud and model theft.",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-12/html/CREC-2026-01-12-pt1-PgH621-5.htm",
+      "sourceName": "Congressional Record",
+      "basis": "stated",
+      "reasoning": null
+    },
+    {
+      "id": "zoe-lofgren-2024-08-07-15",
+      "member": {
+        "name": "Zoe Lofgren",
+        "chamber": "house",
+        "state": "CA",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "defends-open",
+      "scope": "subject",
+      "type": "letter",
+      "date": "2024-08-07",
+      "quote": "[t]he natural response from developers will be to stop releasing open-source models.",
+      "summary": "As Science Committee Ranking Member, warned Sen. Wiener that SB 1047's treatment of open-source models could have unintended consequences and that kill switches would decimate ecosystems built on models; cited NTIA's view that government should not restrict open-weight models at this time.",
+      "url": "https://democrats-science.house.gov/download/8724-to-senator-wiener&download=1",
+      "sourceName": "Letter to Sen. Scott Wiener (House Science Democrats)",
+      "basis": "stated",
+      "reasoning": "Her strongest on-record defence of open models. SB 1047 was a general frontier-safety bill, not an adversary-origin rule; she may still distinguish TRACE. Most likely House Democrat to raise open-source objections."
+    },
+    {
+      "id": "zoe-lofgren-2024-08-19-16",
+      "member": {
+        "name": "Zoe Lofgren",
+        "chamber": "house",
+        "state": "CA",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "defends-open",
+      "scope": "subject",
+      "type": "letter",
+      "date": "2024-08-19",
+      "quote": "many of the key innovations that led us to this moment were due to open source and open science.",
+      "summary": "Co-signed with Anna Eshoo a letter to Assembly Speaker Rivas arguing openness is critical to transparency, safety and competition, while acknowledging open-source development can be abused by malicious actors.",
+      "url": "https://democrats-science.house.gov/download/speaker-rivas-re-sb-1047-letter&download=1",
+      "sourceName": "Letter to CA Assembly Speaker Rivas",
+      "basis": "stated",
+      "reasoning": "The acknowledgement of abuse risk leaves room for targeted controls."
+    },
+    {
+      "id": "anna-eshoo-2024-08-19-17",
+      "member": {
+        "name": "Anna Eshoo",
+        "chamber": "house",
+        "state": "CA",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "defends-open",
+      "scope": "subject",
+      "type": "letter",
+      "date": "2024-08-19",
+      "quote": "openness promotes competition and innovation by creating an ecosystem where small firms have access to markets.",
+      "summary": "Co-signed the Rivas letter defending open-source development. FORMER MEMBER: per the brief, retired from Congress in Jan 2025 (not confirmed on a fetched page); will not speak on TRACE.",
+      "url": "https://democrats-science.house.gov/download/speaker-rivas-re-sb-1047-letter&download=1",
+      "sourceName": "Letter to CA Assembly Speaker Rivas",
+      "basis": "stated",
+      "reasoning": "Former member; context only."
+    },
+    {
+      "id": "zoe-lofgren-2024-09-29-18",
+      "member": {
+        "name": "Zoe Lofgren",
+        "chamber": "house",
+        "state": "CA",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "press-release",
+      "date": "2024-09-29",
+      "quote": "I also believe this is an issue that should be handled at the federal level.",
+      "summary": "Commended Newsom's SB 1047 veto; said AI risk frameworks should be empirical and fit for purpose.",
+      "url": "https://democrats-science.house.gov/news/press-releases/ranking-member-lofgren-commends-governor-newsom-for-veto-of-over-restrictive-california-ai-bill",
+      "sourceName": "House Science Democrats press release",
+      "basis": "stated",
+      "reasoning": "Supports federal over state AI rules; not about open models or TRACE."
+    },
+    {
+      "id": "ro-khanna-2024-08-15-19",
+      "member": {
+        "name": "Ro Khanna",
+        "chamber": "house",
+        "state": "CA",
+        "district": 17,
+        "party": "D"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "letter",
+      "date": "2024-08-15",
+      "quote": "we are concerned SB 1047 creates unnecessary risks for California's economy with very little public safety benefit.",
+      "summary": "Among House members (with Lofgren, Eshoo, Scott Peters) who urged Newsom to veto SB 1047. The article does not show the letter addressing open-source models.",
+      "url": "https://insider.govtech.com/california/news/congressional-democrats-urge-veto-of-california-ai-bill",
+      "sourceName": "GovTech Insider (19 Aug 2024)",
+      "basis": "stated",
+      "reasoning": "Opposition to a broad state safety bill, not a defence of open models per se. Date approximate (released the Thursday before 19 Aug 2024). District shown on Khanna's 2026 page, not this one."
+    },
+    {
+      "id": "scott-peters-2024-08-15-20",
+      "member": {
+        "name": "Scott Peters",
+        "chamber": "house",
+        "state": "CA",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "letter",
+      "date": "2024-08-15",
+      "quote": null,
+      "summary": "Co-signed the congressional letter urging a veto of SB 1047; the article does not show the letter addressing open-source.",
+      "url": "https://insider.govtech.com/california/news/congressional-democrats-urge-veto-of-california-ai-bill",
+      "sourceName": "GovTech Insider (19 Aug 2024)",
+      "basis": "stated",
+      "reasoning": "Weak evidence on TRACE."
+    },
+    {
+      "id": "nancy-pelosi-2024-08-16-21",
+      "member": {
+        "name": "Nancy Pelosi",
+        "chamber": "house",
+        "state": "CA",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "press-release",
+      "date": "2024-08-16",
+      "quote": "well-intentioned but ill informed",
+      "summary": "Opposed SB 1047 as more harmful than helpful to California's AI leadership; the statement does not mention open source.",
+      "url": "https://pelosi.house.gov/news/press-releases/pelosi-statement-opposition-california-senate-bill-1047",
+      "sourceName": "Rep. Pelosi press release",
+      "basis": "stated",
+      "reasoning": "Not about open models; weak signal on TRACE."
+    },
+    {
+      "id": "ro-khanna-2026-08-13-22",
+      "member": {
+        "name": "Ro Khanna",
+        "chamber": "house",
+        "state": "CA",
+        "district": 17,
+        "party": "D"
+      },
+      "stance": "favours-restriction",
+      "scope": "subject",
+      "type": "letter",
+      "date": "2026-08-13",
+      "quote": null,
+      "summary": "As Ranking Member of the House China Select Committee, pressed Commerce on CAISI leadership and asked how it will measure and mitigate national-security risks from 'advanced PRC open-weight models', citing vulnerabilities in Moonshot's Kimi K3.",
+      "url": "https://democrats-selectcommitteeontheccp.house.gov/media/press-releases/khanna-raises-alarm-over-center-ai-standards-and-innovations-caisi-lack",
+      "sourceName": "Select Committee on the CCP (Democrats) press release",
+      "basis": "inferred",
+      "reasoning": "Inferred: concern about PRC open-weight models is TRACE's core premise, so Khanna could support adversary-targeted controls despite his 2024 SB 1047 opposition. He did not call for KYC on downloads."
+    },
+    {
+      "id": "jay-obernolte-2024-12-17-23",
+      "member": {
+        "name": "Jay Obernolte",
+        "chamber": "house",
+        "state": "CA",
+        "district": null,
+        "party": "R"
+      },
+      "stance": "defends-open",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2024-12-17",
+      "quote": "Open AI models encourage innovation and competition, and limited evidence shows they should be restricted.",
+      "summary": "Chaired the bipartisan House AI Task Force, whose final report found open models should not be restricted on current evidence and recommended Congress monitor risks while encouraging innovation.",
+      "url": "https://www.steptoe.com/en/news-publications/steptechtoe-blog/summary-of-the-bipartisan-house-task-force-report-on-artificial-intelligence.html",
+      "sourceName": "Steptoe summary of House AI Task Force report",
+      "basis": "stated",
+      "reasoning": "Quote is the report's key finding (as summarized by Steptoe), attributable to the task force Obernolte chaired. TRACE targets adversary-origin models; Obernolte may see it as consistent with 'monitor risks' or as an unjustified restriction. Report date from the Science Committee release."
+    },
+    {
+      "id": "ted-lieu-2024-12-17-24",
+      "member": {
+        "name": "Ted Lieu",
+        "chamber": "house",
+        "state": "CA",
+        "district": null,
+        "party": "D"
+      },
+      "stance": "defends-open",
+      "scope": "subject",
+      "type": "statement",
+      "date": "2024-12-17",
+      "quote": null,
+      "summary": "Co-chaired the House AI Task Force whose report found that open models encourage innovation and that limited evidence supports restricting them.",
+      "url": "https://science.house.gov/2024/12/house-bipartisan-task-force-on-artificial-intelligence-delivers-report",
+      "sourceName": "House Science Committee release",
+      "basis": "inferred",
+      "reasoning": "Inferred from co-chairing the report; his release remarks did not address open models."
+    },
+    {
+      "id": "jay-obernolte-2025-04-08-25",
+      "member": {
+        "name": "Jay Obernolte",
+        "chamber": "house",
+        "state": "CA",
+        "district": null,
+        "party": "R"
+      },
+      "stance": "defends-open",
+      "scope": "subject",
+      "type": "hearing",
+      "date": "2025-04-08",
+      "quote": "Open-weight models underpin much of the AI and technology infrastructure worldwide, including in the United States.",
+      "summary": "At the 'DeepSeek: A Deep Dive' hearing, warned that if China surpasses the US in open-weight models, the US risks ceding global AI infrastructure leadership, and urged adoption of American models.",
+      "url": "https://www.techpolicy.press/transcript-house-hearing-on-deepseek",
+      "sourceName": "Tech Policy Press hearing transcript",
+      "basis": "stated",
+      "reasoning": "Pro-open-weight framed as competition with China; does not address tracking downloads of Chinese models."
+    },
+    {
+      "id": "brian-babin-2025-04-08-26",
+      "member": {
+        "name": "Brian Babin",
+        "chamber": "house",
+        "state": "TX",
+        "district": null,
+        "party": "R"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "hearing",
+      "date": "2025-04-08",
+      "quote": "DeepSeek could become the foundation for global AI applications",
+      "summary": "Argued that without US leadership in open-weight models, DeepSeek could underpin global AI with hidden vulnerabilities; urged competing through innovation and free markets rather than imitating China.",
+      "url": "https://www.techpolicy.press/transcript-house-hearing-on-deepseek",
+      "sourceName": "Tech Policy Press hearing transcript",
+      "basis": "stated",
+      "reasoning": "Sees Chinese open models as a threat but prefers innovation over regulation; could go either way on TRACE."
+    },
+    {
+      "id": "jim-baird-2025-04-08-27",
+      "member": {
+        "name": "Jim Baird",
+        "chamber": "house",
+        "state": "IN",
+        "district": null,
+        "party": "R"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "hearing",
+      "date": "2025-04-08",
+      "quote": "it's difficult to control the data, how it gets out",
+      "summary": "Acknowledged openness stimulates innovation but raised concerns about controlling data once released.",
+      "url": "https://www.techpolicy.press/transcript-house-hearing-on-deepseek",
+      "sourceName": "Tech Policy Press hearing transcript",
+      "basis": "stated",
+      "reasoning": null
+    },
+    {
+      "id": "ted-cruz-2024-07-31-28",
+      "member": {
+        "name": "Ted Cruz",
+        "chamber": "senate",
+        "state": "TX",
+        "district": null,
+        "party": "R"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "press-release",
+      "date": "2024-07-31",
+      "quote": "what is happening here is a tale as old as time: regulatory capture.",
+      "summary": "Argued broad AI regulation would protect large incumbents and push innovation to China; also cited reporting that China uses open-source AI to catch up to the US.",
+      "url": "https://www.commerce.senate.gov/press/rep/release/sen-cruz-congress-should-not-allow-a-big-govt-big-tech-takeover-of-ai-2024-7/",
+      "sourceName": "Senate Commerce (Republicans) press release",
+      "basis": "stated",
+      "reasoning": "His regulatory-capture argument mirrors critics' claim that TRACE favours big labs, but his China framing could support it. Unclear."
+    },
+    {
+      "id": "ted-cruz-2025-05-08-29",
+      "member": {
+        "name": "Ted Cruz",
+        "chamber": "senate",
+        "state": "TX",
+        "district": null,
+        "party": "R"
+      },
+      "stance": "mixed",
+      "scope": "subject",
+      "type": "hearing",
+      "date": "2025-05-08",
+      "quote": "To lead in AI, the U.S. cannot allow regulation, even the supposedly benign kind, to choke innovation or adoption.",
+      "summary": "Opening remarks for 'Winning the AI Race' hearing opposing European-style AI regulation.",
+      "url": "https://www.commerce.senate.gov/press/rep/release/sen-cruz-adopting-europe-s-approach-on-regulation-will-cause-china-to-win-the-ai-race-2025-5/",
+      "sourceName": "Senate Commerce (Republicans) press release",
+      "basis": "stated",
+      "reasoning": "General anti-regulation stance; no mention of open models."
+    },
+    {
+      "id": "gabe-evans-2026-09-01-31",
+      "member": {
+        "name": "Gabe Evans",
+        "chamber": "house",
+        "state": "CO",
+        "district": null,
+        "party": "R"
+      },
+      "stance": "defends-open",
+      "scope": "subject",
+      "type": "press-release",
+      "date": "2026-09-01",
+      "quote": "This bill helps unleash American open-source AI while implementing common sense consumer protections.",
+      "summary": "Sponsor of the Open-Source AI Leadership Act.",
+      "url": "https://gabeevans.house.gov/media/press-releases/rep-gabe-evans-open-source-ai-leadership-act-passes-energy-commerce",
+      "sourceName": "Rep. Gabe Evans press release",
+      "basis": "stated",
+      "reasoning": "Pro-US open source, anti-China framing; position on TRACE unclear."
+    },
+    {
+      "id": "josh-hawley-2025-01-29-32",
+      "member": {
+        "name": "Josh Hawley",
+        "chamber": "senate",
+        "state": "MO",
+        "district": null,
+        "party": "R"
+      },
+      "stance": "favours-restriction",
+      "scope": "subject",
+      "type": "press-release",
+      "date": "2025-01-29",
+      "quote": "America cannot afford to empower our greatest adversary at the expense of our own strength.",
+      "summary": "Introduced a bill to sever US–China AI technology flows, research and investment.",
+      "url": "https://www.hawley.senate.gov/?p=5845",
+      "sourceName": "Sen. Hawley press release",
+      "basis": "stated",
+      "reasoning": "Likely ally of TRACE's goals in the Senate."
+    }
+  ],
+  "notFound": [
+    "adversary-ai: Any member of Congress (other than the two sponsors) publicly reacting to the TRACE Act since 2026-12-09: searched web and news; only a Diario Bitcoin article found, with no member quotes.",
+    "adversary-ai: TRACE Act bill number H.R. 11301 and official text: not seen on any page read; Diario Bitcoin listed covered countries as China, Iran and North Korea (not Russia) plus capability-threshold models.",
+    "adversary-ai: Any member of Congress publicly criticizing Hawley's S. 321 for criminalizing open-model downloads: The Register and Lawfare (academic authors) criticized it, but no member statement found.",
+    "adversary-ai: Congress.gov pages: blocked by robots (cosponsors for H.R. 4142 beyond the 3 original cosponsors not confirmable); used govinfo/Quiver instead.",
+    "adversary-ai: Name of the one Democratic cosponsor of S. 2177 shown in AIP's tally (likely Peters, but AIP lists him as primary sponsor).",
+    "adversary-ai: Bill number for the Advanced AI Security Readiness Act (2025).",
+    "adversary-ai: Floor or committee recorded votes for any of these bills: none found; H.R. 10152 advanced by voice vote in subcommittee.",
+    "adversary-ai: Whether DeepSeek restrictions were enacted in the FY2026 NDAA: mentioned in congress.net coverage only; not verified.",
+    "adversary-ai: Senate cosponsors of S. 1638 beyond Rosen; and Senate number for the press release's bill not shown on Cassidy's page (number from Steptoe tracker).",
+    "export-controls: ENFORCE Act (H.R. 8315): the three members who voted no at the 2024-05-22 HFAC markup are not named on the HFAC release, MeriTalk, LegiScan or AIP pages; no member objecting on open-source grounds was found. Committee vote record on docs.house.gov not located.",
+    "export-controls: Remote Access Security Act: Senate companion/action not found; full cosponsor list beyond the five original cosponsors not read (congress.gov not fetched). States for most nay voters not shown on the Clerk page fetched, left null.",
+    "export-controls: Chip Security Act: full list of ~30 House cosponsors not read; no committee markup or floor vote found. The Select Committee release says Moolenaar 'introduced' it while bill text lists Huizenga as sponsor.",
+    "export-controls: GAIN AI Act: standalone bill number not confirmed; no recorded vote on GAIN AI itself (Senate 77-20 was on the whole NDAA). No member of Congress quoted opposing it; Axios reported the administration lobbied House Majority Leader Scalise, but his own position was not stated.",
+    "export-controls: AI OVERWATCH Act (H.R. 6875): introduction date, full 15-cosponsor list and floor status not confirmed. Senate version number and final FY2027 NDAA outcome not confirmed.",
+    "export-controls: No enacted or introduced bill found that imposes a statutory know-your-customer mandate on cloud/IaaS providers; KYC for IaaS appears in Commerce/BIS rulemaking (2024 proposed rule), not pages read as legislation. H.R. 9546 is the closest bill found.",
+    "export-controls: No 2025-2026 bill found that expressly limits export of open model weights. A July 2026 Washington Examiner op-ed said proposals to ban or limit open models were being deliberated but named no bill or member. Hawley's S.321 import ban does not name model weights.",
+    "export-controls: April 22, 2026 HFAC export-control slate: Bloomberg Law article paywalled; members who voted against individual bills not named in the markup summary.",
+    "export-controls: AI Cyber Defense Act bill number not found.",
+    "export-controls: Bioguide IDs not shown on any page read; all left null.",
+    "open-models: No member of Congress found publicly criticizing (or praising, beyond sponsors) the TRACE Act since 9 Dec 2026. Searched web news for TRACE Act / Gottheimer / Hugging Face / know-your-customer; Steptoe Dec 2026 tracker does not list it; Tech Policy Press Nov 2026 roundup predates it.",
+    "open-models: Congress.gov page for H.R. 11301 not read; bill number, introduction date and cosponsors come from the brief and DiarioBitcoin (which gave no number).",
+    "open-models: Senate roll call for the 99-1 moratorium vote not fetched from senate.gov; Cruz's yea is inferred from the tally; Hawley's and Rand Paul's individual votes/statements not confirmed (TIME says they resisted the moratorium, without quotes). NBC News page blocked by robots (not retried elsewhere).",
+    "open-models: Bill number for Hawley's Decoupling Act and for the No Adversarial AI Act not shown on pages read.",
+    "open-models: Whether the Great American AI Act discussion draft was introduced as a numbered bill (FRONTIER Act H.R. 9925 is listed separately); no open-weight provisions found in it.",
+    "open-models: No Ro Khanna statement explicitly defending open-source/open-weight models found; his on-record items are the SB 1047 veto letter and a 2026 letter on PRC open-weight risks.",
+    "open-models: Anna Eshoo's retirement (Jan 2025) not confirmed on a fetched page; taken from the brief.",
+    "open-models: CREATE AI Act (H.R. 2385, Obernolte; NAIRR) omitted as a bill entry because no page read showed it speaking to open models.",
+    "open-models: No Ted Lieu individual statement on open models found; no 2025-26 Lofgren statement on open models found.",
+    "open-models: Bilirakis's state was not shown on the page read; party/state for other members are as shown on the pages or in the brief."
+  ]
+}

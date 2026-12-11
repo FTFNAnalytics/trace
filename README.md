@@ -5,6 +5,8 @@ Research dossier on Rep. Josh Gottheimer (D-NJ-5) and Rep. John Moolenaar (R-MI-
 ## Contents
 
 - [Gottheimer and Moolenaar — TRACE Act dossier (2026-12-11)](gottheimer-moolenaar-trace-act-dossier-2026-12-11.md)
+- [TRACE Act bill text, H.R. 11301 (sponsors' 7 Dec 2026 draft, transcribed)](bill-text/TRACE-Act-HR11301.md)
+- [Sources](sources.md)
 
 ## Next checkable events
 

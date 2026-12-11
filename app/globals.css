@@ -117,3 +117,15 @@ li.relevant { font-weight: 600; }
 li.relevant .muted { font-weight: 400; }
 .prose { max-width: 72ch; }
 .site-footer { border-top: 1px solid var(--line); padding-top: 16px; padding-bottom: 32px; color: var(--muted); font-size: 0.85rem; }
+
+.now-card { margin: 20px 0 8px; border-left: 4px solid var(--accent); }
+.now-card h2 { margin-bottom: 6px; }
+.process { list-style: none; padding: 0; margin: 24px 0 0; }
+.step { display: grid; grid-template-columns: 40px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.step h2 { font-size: 1.12rem; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.step ul { padding-left: 18px; }
+.step-num { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: var(--none); color: var(--fg); }
+.step-done .step-num { background: var(--accent); color: #fff; }
+.step-current .step-num { background: var(--undecided); color: #2d2400; box-shadow: 0 0 0 4px rgba(201, 162, 39, 0.25); }
+.step-ahead { opacity: 0.85; }
+.tag-now { background: var(--undecided); color: #2d2400; border-color: transparent; font-weight: 600; }

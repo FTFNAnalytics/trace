@@ -52,6 +52,9 @@ export default function BillPage() {
             <a href={congressGovBillUrl(bill, "all-actions")}>All actions</a>
           </p>
         )}
+        <p className="small">
+          <Link href="/process">How a bill moves through Congress, and what this one still needs</Link>
+        </p>
         <ul className="notes">
           {bill.statusNotes.map((n) => <li key={n}>{n}</li>)}
         </ul>

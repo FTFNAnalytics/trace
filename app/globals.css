@@ -129,3 +129,12 @@ li.relevant .muted { font-weight: 400; }
 .step-current .step-num { background: var(--undecided); color: #2d2400; box-shadow: 0 0 0 4px rgba(201, 162, 39, 0.25); }
 .step-ahead { opacity: 0.85; }
 .tag-now { background: var(--undecided); color: #2d2400; border-color: transparent; font-weight: 600; }
+
+/* Records and money */
+details.person { padding: 0.6rem 0.9rem; margin: 0.5rem 0; }
+details.person summary { cursor: pointer; }
+details.person .evidence { margin-top: 0.6rem; }
+.money-table td.num, .money-table th.num { text-align: right; white-space: nowrap; }
+.type-tag { display: inline-block; font-size: 0.75rem; padding: 0.05rem 0.4rem; border-radius: 0.4rem; border: 1px solid currentColor; opacity: 0.85; white-space: nowrap; }
+.type-outside-for, .type-outside-against { font-style: italic; }
+.caveats li { margin: 0.25rem 0; }

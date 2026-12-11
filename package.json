@@ -1,0 +1,33 @@
+{
+  "name": "trace-bill-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "ingest": "node scripts/ingest.ts",
+    "ingest:members": "node scripts/ingest.ts --only=members",
+    "ingest:bill": "node scripts/ingest.ts --only=bill",
+    "ingest:safe": "node scripts/ingest.ts --keep-on-error",
+    "check:data": "node scripts/check-data.ts",
+    "test": "node --test \"lib/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3"
+  }
+}

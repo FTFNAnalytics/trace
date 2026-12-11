@@ -1,0 +1,116 @@
+{
+  "congress": 119,
+  "type": "hr",
+  "number": "11301",
+  "title": "TRACE Act",
+  "shortTitle": "TRACE Act",
+  "introducedDate": "2026-12-09",
+  "originChamber": "house",
+  "summary": "Requires U.S. platforms that distribute AI models (for example Hugging Face or GitHub) to collect registration information from anyone who uploads or downloads a \"covered model\": a foundation model, AI agent or tool developed by, or derived from one developed by, a foreign entity of concern (China, Russia, Iran, North Korea), subject to a Commerce Department size threshold, a Commerce designation, or the uploader declaring it is built for offensive cyber operations or chemical, biological, radiological or nuclear weapons work.",
+  "introducedBy": [
+    { "role": "sponsor", "bioguide": "G000583", "name": "Josh Gottheimer", "chamber": "house", "state": "NJ", "district": 5, "party": "D" },
+    { "role": "introduced-with", "bioguide": "M001194", "name": "John Moolenaar", "chamber": "house", "state": "MI", "district": 2, "party": "R" }
+  ],
+  "referredTo": ["House Committee on Energy and Commerce"],
+  "relevantCommittees": [
+    { "chamber": "house", "nameIncludes": "Energy and Commerce", "reason": "The bill was referred here." },
+    { "chamber": "house", "nameIncludes": "Intelligence", "reason": "Oversees NSA and cyber matters the sponsors cite (our reading, not a referral)." },
+    { "chamber": "house", "nameIncludes": "Strategic Competition", "reason": "The China select committee chaired by co-lead Moolenaar (our reading, not a referral)." },
+    { "chamber": "house", "nameIncludes": "Homeland Security", "reason": "Cybersecurity jurisdiction (our reading, not a referral)." },
+    { "chamber": "senate", "nameIncludes": "Commerce, Science", "reason": "Likely Senate counterpart to Energy and Commerce for this subject (our reading)." },
+    { "chamber": "senate", "nameIncludes": "Intelligence", "reason": "Cyber and foreign-threat oversight (our reading)." },
+    { "chamber": "senate", "nameIncludes": "Homeland Security", "reason": "Cybersecurity jurisdiction (our reading)." }
+  ],
+  "provisions": [
+    {
+      "heading": "Who must register",
+      "points": [
+        "Covered platforms are U.S.-based or serve U.S. users, and must collect registration information before a user uploads or downloads a covered model.",
+        "Downloaders give name, country, affiliation, a verified email and phone, and payment information where applicable.",
+        "Individual uploaders give government ID. Organizations give formation or registration documents, an EIN where applicable, and the name and verification of each beneficial owner."
+      ]
+    },
+    {
+      "heading": "What counts as a covered model",
+      "points": [
+        "A foundation model, AI agent or tool developed or provided by a foreign entity of concern (42 U.S.C. 18741(a): China, Russia, Iran, North Korea), or derived from one.",
+        "For foundation models, it must also meet a parameter threshold the Commerce Secretary sets within a year and updates yearly, be designated by the Secretary, or be declared by the uploader as trained, tuned or marketed for offensive cyber operations or CBRN weapons development."
+      ]
+    },
+    {
+      "heading": "Privacy limits",
+      "points": [
+        "Data may be used only for the bill's purpose: no sale or transfer, no ad targeting, profiling or model training.",
+        "Data minimization and encryption safeguards; deletion two years after last account access.",
+        "Disclosure only under a warrant, court order or subpoena (plus processors and the user); breach notification within 30 days."
+      ]
+    },
+    {
+      "heading": "Penalties and safe harbor",
+      "points": [
+        "Platforms: up to $50,000 per violation. Users who knowingly give false information: up to $10,000 per violation.",
+        "Safe harbor for platforms with a written compliance program that act within 10 business days of a report or actual knowledge."
+      ]
+    },
+    {
+      "heading": "Rules of construction",
+      "points": [
+        "Compliant users may not be denied access.",
+        "No registration for models that are not covered.",
+        "No government review or approval of models before upload."
+      ]
+    }
+  ],
+  "statusNotes": [
+    "Introduced 9 December 2026 and referred to the House Committee on Energy and Commerce.",
+    "As of 10 December 2026, Congress.gov listed the bill without published text. The sponsors' posted text, dated 7 December 2026, is the checkable version.",
+    "The 119th Congress ends 3 January 2027. If the bill is not passed by then it must be reintroduced in the 120th Congress under a new number; add that bill under alsoTrack as a successor and the tracker will follow it.",
+    "No Senate companion was known as of 11 December 2026."
+  ],
+  "topics": [
+    "AI model distribution",
+    "Know-your-customer rules for AI platforms",
+    "Foreign adversary AI",
+    "Open-weight and open-source AI",
+    "Cybersecurity",
+    "China"
+  ],
+  "alsoTrack": [],
+  "relatedBills": [
+    {
+      "congress": 119, "type": "hr", "number": "9546",
+      "title": "Cloud Security Act",
+      "relationship": "Same two sponsors (June 2026): lets cloud providers voluntarily report suspected adversary misuse of rented advanced AI chips to Commerce",
+      "alignment": "same",
+      "note": "Treated as pointing the same way as TRACE: both make AI infrastructure providers responsible for spotting adversary use. Change to \"unclear\" if you disagree."
+    },
+    {
+      "congress": 119, "type": "hr", "number": "10981",
+      "title": "American AI Security Act",
+      "relationship": "Gottheimer with Rep. Lawler: mandatory NSA pre-deployment review of the most powerful U.S. models",
+      "alignment": "unclear",
+      "note": "Same policy area, but backing NSA review of U.S. models does not by itself imply a view on registration for foreign-origin models. Shown for context only."
+    }
+  ],
+  "unnumberedRelatedBills": [
+    { "title": "China FIREWALL Act", "relationship": "Gottheimer: ban Chinese open-weight models from federal devices and systems" },
+    { "title": "No DeepSeek on Government Devices Act", "relationship": "Gottheimer: enacted through the FY26 NDAA" }
+  ],
+  "sources": [
+    {
+      "label": "Sponsors' press release, 9 Dec 2026",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "note": "Names the TRACE Act and both lead members. Does not state the bill number."
+    },
+    {
+      "label": "Trace research dossier, 11 Dec 2026",
+      "url": "https://github.com/FTFNAnalytics/trace/blob/main/gottheimer-moolenaar-trace-act-dossier-2026-12-11.md",
+      "note": "Source of the bill number, the provision breakdown and the related bills."
+    }
+  ],
+  "breakdownSource": {
+    "repo": "FTFNAnalytics/trace",
+    "path": "gottheimer-moolenaar-trace-act-dossier-2026-12-11.md",
+    "commit": "ef4b20b"
+  }
+}

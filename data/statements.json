@@ -1,0 +1,34 @@
+{
+  "statements": [
+    {
+      "id": "gottheimer-2026-12-09-release",
+      "member": { "bioguide": "G000583", "name": "Josh Gottheimer", "chamber": "house", "state": "NJ", "district": 5, "party": "D" },
+      "date": "2026-12-09",
+      "type": "press-release",
+      "scope": "bill",
+      "stance": "support",
+      "basis": "stated",
+      "quote": "Right now, anyone can download these tools without leaving a trace",
+      "summary": "Announces the TRACE Act, saying platforms should know who uploads or downloads powerful AI and hacking tools built by China and other foreign adversaries so attackers can be held accountable.",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "sourceName": "Office of Rep. Josh Gottheimer",
+      "checkedOn": "2026-12-11",
+      "note": "Checked against a stored copy of the page dated 10 Dec 2026."
+    },
+    {
+      "id": "moolenaar-2026-12-09-release",
+      "member": { "bioguide": "M001194", "name": "John Moolenaar", "chamber": "house", "state": "MI", "district": 2, "party": "R" },
+      "date": "2026-12-09",
+      "type": "press-release",
+      "scope": "bill",
+      "stance": "support",
+      "basis": "stated",
+      "quote": "If they host a Chinese model, they need to know who is using it",
+      "summary": "Says the TRACE Act requires American platforms that distribute AI models to know their customers, because Chinese hackers use Chinese models distributed through American platforms.",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "sourceName": "Office of Rep. Josh Gottheimer (joint release)",
+      "checkedOn": "2026-12-11",
+      "note": "Checked against a stored copy of the page dated 10 Dec 2026."
+    }
+  ]
+}
